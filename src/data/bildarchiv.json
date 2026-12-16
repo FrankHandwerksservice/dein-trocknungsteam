@@ -301,6 +301,69 @@
       "hoehe": 1193,
       "herkunft": "eigenes Bild (Bestand)",
       "verwendet_in": []
+    },
+    {
+      "datei": "/images/archiv/feuchtemessung-bad-messgeraet.webp",
+      "alt": "Feuchtemessung an einer Badwand mit Messgerät und Elektrode",
+      "themen": [
+        "leckortung",
+        "feuchtemessung",
+        "messung",
+        "bad",
+        "wasserschaden"
+      ],
+      "titelbild_geeignet": true,
+      "breite": 1600,
+      "hoehe": 1064,
+      "herkunft": "Lizenzbild (nicht eigenes Team – im Text nicht als eigene Mitarbeiter bezeichnen)",
+      "verwendet_in": []
+    },
+    {
+      "datei": "/images/archiv/leckortung-waermebildkamera-dusche.webp",
+      "alt": "Leckortung mit Wärmebildkamera an der Wand einer Dusche",
+      "themen": [
+        "leckortung",
+        "thermografie",
+        "bad",
+        "dusche",
+        "fussbodenheizung"
+      ],
+      "titelbild_geeignet": true,
+      "breite": 1600,
+      "hoehe": 1064,
+      "herkunft": "Lizenzbild (nicht eigenes Team – im Text nicht als eigene Mitarbeiter bezeichnen)",
+      "verwendet_in": []
+    },
+    {
+      "datei": "/images/archiv/leckortung-endoskop-bad.webp",
+      "alt": "Techniker untersucht mit einer Endoskopkamera den Boden neben einer Badewanne",
+      "themen": [
+        "leckortung",
+        "endoskopie",
+        "bad",
+        "rohrbruch"
+      ],
+      "titelbild_geeignet": true,
+      "breite": 1600,
+      "hoehe": 1067,
+      "herkunft": "Lizenzbild (nicht eigenes Team – im Text nicht als eigene Mitarbeiter bezeichnen)",
+      "verwendet_in": []
+    },
+    {
+      "datei": "/images/archiv/leckortung-akustik-bad.webp",
+      "alt": "Akustische Leckortung: Techniker horcht mit Bodenmikrofon und Kopfhörer im Bad nach einem Rohrleck",
+      "themen": [
+        "leckortung",
+        "akustik",
+        "bad",
+        "rohrbruch",
+        "wasserschaden"
+      ],
+      "titelbild_geeignet": true,
+      "breite": 1408,
+      "hoehe": 1008,
+      "herkunft": "Lizenzbild (nicht eigenes Team – im Text nicht als eigene Mitarbeiter bezeichnen)",
+      "verwendet_in": []
     }
   ]
 }
