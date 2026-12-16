@@ -1,11 +1,21 @@
 ---
 import BaseLayout from './BaseLayout.astro';
 import CallButton from '../components/CallButton.astro';
+import sharp from 'sharp';
+import path from 'node:path';
 
 const {
   title, metaDescription, pubDate, dateModified, heroImage, slug,
   serviceHref, serviceLabel, author = "Philipp Frank", authorBio, sources,
 } = Astro.props;
+// Feste Bildmaße gegen Layout-Springen (CLS); werden beim Bauen aus der Bilddatei gelesen
+let heroWidth, heroHeight;
+if (heroImage && heroImage.startsWith('/')) {
+  try {
+    const meta = await sharp(path.join(process.cwd(), 'public', heroImage)).metadata();
+    heroWidth = meta.width; heroHeight = meta.height;
+  } catch {}
+}
 const formattedDate = pubDate.toLocaleDateString('de-DE', { year: 'numeric', month: 'long', day: 'numeric' });
 const effectiveModified = dateModified ?? pubDate;
 const formattedModified = effectiveModified.toLocaleDateString('de-DE', { year: 'numeric', month: 'long', day: 'numeric' });
@@ -45,7 +55,7 @@ const combinedJsonLd = JSON.stringify(jsonLdBlocks);
 <BaseLayout title={`${title} | Dein Trocknungsteam`} description={metaDescription} jsonLd={combinedJsonLd} ogImage={heroImage}>
 <article class="section">
 <div class="container prose">
-{heroImage && <img src={heroImage} alt={title} title={title} class="post-hero-image" />}
+{heroImage && <img src={heroImage} alt={title} title={title} class="post-hero-image" width={heroWidth} height={heroHeight} fetchpriority="high" decoding="async" />}
 <p class="post-date">Veröffentlicht am {formattedDate}{dateModified && formattedModified !== formattedDate && <> · Aktualisiert am {formattedModified}</>}</p>
 <slot />
 {sources && sources.length > 0 && (
@@ -77,6 +87,7 @@ const combinedJsonLd = JSON.stringify(jsonLdBlocks);
 <style>
 .post-hero-image {
 width: 100%;
+height: auto;
 max-height: 420px;
 object-fit: cover;
 border-radius: var(--radius);
