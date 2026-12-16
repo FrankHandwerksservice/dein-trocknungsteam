@@ -1,0 +1,306 @@
+{
+  "_hinweis": "Bildarchiv für Blog-Titelbilder und Google-Beiträge. Titelbild: passendes Thema wählen, Bilder mit den wenigsten Einträgen in verwendet_in bevorzugen, nicht dasselbe Bild wie in einem der letzten 4 Artikel. Nach Verwendung den Slug in verwendet_in eintragen. Alt-Text aus 'alt' übernehmen oder passend zum Artikel anpassen.",
+  "bilder": [
+    {
+      "datei": "/images/archiv/bautrocknung-keller-daemmschichttrocknung.webp",
+      "alt": "Bautrocknung im Keller: Dämmschichttrocknung mit Verdichter, Schläuchen, Luftentfeuchter und Ventilator",
+      "themen": [
+        "bautrocknung",
+        "daemmschichttrocknung",
+        "keller",
+        "wasserschaden",
+        "rohrbruch"
+      ],
+      "titelbild_geeignet": true,
+      "breite": 1600,
+      "hoehe": 1068,
+      "herkunft": "eigenes Bild",
+      "verwendet_in": []
+    },
+    {
+      "datei": "/images/archiv/trocknung-gewerbe-flur-schlaeuche.webp",
+      "alt": "Trocknungsgerät mit Luftschläuchen im Flur eines Gewerbegebäudes",
+      "themen": [
+        "bautrocknung",
+        "gewerbe",
+        "wasserschaden",
+        "daemmschichttrocknung"
+      ],
+      "titelbild_geeignet": true,
+      "breite": 1600,
+      "hoehe": 1200,
+      "herkunft": "eigenes Bild",
+      "verwendet_in": []
+    },
+    {
+      "datei": "/images/archiv/bautrocknung-altbau-techniker-messung.webp",
+      "alt": "Techniker prüft das Messprotokoll bei der Bautrocknung im Altbau mit Kondenstrocknern und Ventilatoren",
+      "themen": [
+        "bautrocknung",
+        "messung",
+        "feuchtemessung",
+        "altbau",
+        "kosten",
+        "sanierung"
+      ],
+      "titelbild_geeignet": true,
+      "breite": 1600,
+      "hoehe": 893,
+      "herkunft": "eigenes Bild",
+      "verwendet_in": []
+    },
+    {
+      "datei": "/images/archiv/luftentfeuchter-ventilatoren-wohnraum.webp",
+      "alt": "Drei Luftentfeuchter und zwei Ventilatoren trocknen einen Wohnraum mit Holzboden",
+      "themen": [
+        "bautrocknung",
+        "luftentfeuchter",
+        "wohnung",
+        "wasserschaden",
+        "bautrockner-mieten"
+      ],
+      "titelbild_geeignet": true,
+      "breite": 1536,
+      "hoehe": 1024,
+      "herkunft": "eigenes Bild",
+      "verwendet_in": []
+    },
+    {
+      "datei": "/images/archiv/daemmschichttrocknung-fliesenboden.webp",
+      "alt": "Dämmschichttrocknung unter einem Fliesenboden: Trockner mit Wasserabscheider und Schläuchen zu Bohrlöchern am Wandrand",
+      "themen": [
+        "daemmschichttrocknung",
+        "estrich",
+        "fussboden",
+        "wasserschaden",
+        "bautrocknung"
+      ],
+      "titelbild_geeignet": true,
+      "breite": 1536,
+      "hoehe": 1024,
+      "herkunft": "eigenes Bild",
+      "verwendet_in": []
+    },
+    {
+      "datei": "/images/archiv/bautrocknung-rohbau-trocknungsgeraete.webp",
+      "alt": "Mehrere Trocknungsgeräte mit Schläuchen bei der Bautrocknung im Rohbau",
+      "themen": [
+        "bautrocknung",
+        "neubau",
+        "rohbau",
+        "estrich",
+        "gewerbe"
+      ],
+      "titelbild_geeignet": true,
+      "breite": 1600,
+      "hoehe": 800,
+      "herkunft": "eigenes Bild",
+      "verwendet_in": []
+    },
+    {
+      "datei": "/images/archiv/trocknungsgeraete-estrich-raum.webp",
+      "alt": "Trocknungsgeräte mit Schläuchen auf Estrich in einem hellen Raum",
+      "themen": [
+        "bautrocknung",
+        "bautrockner-mieten",
+        "estrich",
+        "neubau",
+        "kosten"
+      ],
+      "titelbild_geeignet": true,
+      "breite": 1600,
+      "hoehe": 900,
+      "herkunft": "eigenes Bild",
+      "verwendet_in": []
+    },
+    {
+      "datei": "/images/archiv/luftentfeuchter-stromzaehler-detail.webp",
+      "alt": "Luftentfeuchter mit eingebautem Stromzähler zur genauen Abrechnung des Verbrauchs",
+      "themen": [
+        "bautrocknung",
+        "stromkosten",
+        "kosten",
+        "luftentfeuchter",
+        "bautrockner-mieten"
+      ],
+      "titelbild_geeignet": false,
+      "breite": 1000,
+      "hoehe": 1000,
+      "herkunft": "eigenes Bild",
+      "verwendet_in": []
+    },
+    {
+      "datei": "/images/bautrocknung/fahrzeug-geraete.jpg",
+      "alt": "Fahrzeug von Dein Trocknungsteam mit Trocknungsgeräten",
+      "themen": [
+        "bautrocknung",
+        "fahrzeug",
+        "team"
+      ],
+      "titelbild_geeignet": true,
+      "breite": 2560,
+      "hoehe": 1710,
+      "herkunft": "eigenes Bild (Bestand)",
+      "verwendet_in": [
+        "gebaeudeversicherung-bei-wasserschaden-wer-zahlt-was"
+      ]
+    },
+    {
+      "datei": "/images/bautrocknung/trocknungsgeraet-detail.webp",
+      "alt": "Detailansicht eines Trocknungsgeräts im Einsatz",
+      "themen": [
+        "bautrocknung",
+        "luftentfeuchter"
+      ],
+      "titelbild_geeignet": true,
+      "breite": 1440,
+      "hoehe": 960,
+      "herkunft": "eigenes Bild (Bestand)",
+      "verwendet_in": [
+        "bautrocknung-kosten-was-kostet-die-technische-trocknung",
+        "effiziente-bautrocknung-warum-der-einfache-ventilator-nicht-ausreicht"
+      ]
+    },
+    {
+      "datei": "/images/bautrocknung/trocknungsgeraet-flur.webp",
+      "alt": "Trocknungsgerät im Flur einer Wohnung",
+      "themen": [
+        "bautrocknung",
+        "wohnung",
+        "bautrockner-mieten"
+      ],
+      "titelbild_geeignet": true,
+      "breite": 1536,
+      "hoehe": 1024,
+      "herkunft": "eigenes Bild (Bestand)",
+      "verwendet_in": [
+        "bautrockner-mieten-kosten-fachbetrieb",
+        "wasserschaden-was-tun-erste-schritte",
+        "wasserschaden-unter-dem-estrich"
+      ]
+    },
+    {
+      "datei": "/images/bautrocknung/trocknungsgeraet-wand.jpg",
+      "alt": "Trocknungsgerät vor einer feuchten Wand",
+      "themen": [
+        "bautrocknung",
+        "feuchte-wand"
+      ],
+      "titelbild_geeignet": true,
+      "breite": 800,
+      "hoehe": 600,
+      "herkunft": "eigenes Bild (Bestand)",
+      "verwendet_in": [
+        "wer-zahlt-die-bautrocknung-nach-einem-wasserschaden"
+      ]
+    },
+    {
+      "datei": "/images/blog/hausratversicherung-haus-lupe.webp",
+      "alt": "Haus unter der Lupe als Symbol für die Prüfung durch die Versicherung",
+      "themen": [
+        "versicherung",
+        "hausratversicherung",
+        "wohngebaeudeversicherung"
+      ],
+      "titelbild_geeignet": true,
+      "breite": 1400,
+      "hoehe": 1051,
+      "herkunft": "eigenes Bild (Bestand)",
+      "verwendet_in": [
+        "hausratversicherung-wasserschaden-was-zahlt-sie"
+      ]
+    },
+    {
+      "datei": "/images/leckortung/messtechnik.webp",
+      "alt": "Messtechnik zur Leckortung",
+      "themen": [
+        "leckortung",
+        "messung"
+      ],
+      "titelbild_geeignet": true,
+      "breite": 2048,
+      "hoehe": 1363,
+      "herkunft": "eigenes Bild (Bestand)",
+      "verwendet_in": [
+        "estrichdaemmschichttrocknung-ablauf-dauer-kosten",
+        "leckortung-bei-wasserschaden-leckagen-schnell-finden"
+      ]
+    },
+    {
+      "datei": "/images/leckortung/thermografie.webp",
+      "alt": "Leckortung mit Wärmebildkamera (Thermografie)",
+      "themen": [
+        "leckortung",
+        "thermografie",
+        "fussbodenheizung"
+      ],
+      "titelbild_geeignet": true,
+      "breite": 1536,
+      "hoehe": 1024,
+      "herkunft": "eigenes Bild (Bestand)",
+      "verwendet_in": [
+        "leckortung-fussbodenheizung",
+        "leckortung-kosten-wer-zahlt"
+      ]
+    },
+    {
+      "datei": "/images/leckortung/endoskopie.webp",
+      "alt": "Leckortung mit Endoskopkamera",
+      "themen": [
+        "leckortung",
+        "endoskopie"
+      ],
+      "titelbild_geeignet": true,
+      "breite": 2000,
+      "hoehe": 1334,
+      "herkunft": "eigenes Bild (Bestand)",
+      "verwendet_in": []
+    },
+    {
+      "datei": "/images/sanierung/bodenverlegung.webp",
+      "alt": "Neuer Bodenbelag nach der Wasserschaden-Sanierung",
+      "themen": [
+        "sanierung",
+        "wiederherstellung",
+        "boden"
+      ],
+      "titelbild_geeignet": true,
+      "breite": 1536,
+      "hoehe": 1024,
+      "herkunft": "eigenes Bild (Bestand)",
+      "verwendet_in": [
+        "wer-zahlt-die-sanierung-nach-einem-wasserschaden"
+      ]
+    },
+    {
+      "datei": "/images/sanierung/malerarbeiten.webp",
+      "alt": "Malerarbeiten bei der Wiederherstellung nach einem Wasserschaden",
+      "themen": [
+        "sanierung",
+        "wiederherstellung",
+        "maler"
+      ],
+      "titelbild_geeignet": true,
+      "breite": 1536,
+      "hoehe": 857,
+      "herkunft": "eigenes Bild (Bestand)",
+      "verwendet_in": [
+        "wasserschaden-sanierung-aus-einer-hand-vom-leck-bis-zum-neuen-anstrich"
+      ]
+    },
+    {
+      "datei": "/images/sanierung/buero-ausbau.jpg",
+      "alt": "Innenausbau eines Büros nach der Sanierung",
+      "themen": [
+        "sanierung",
+        "wiederherstellung",
+        "gewerbe"
+      ],
+      "titelbild_geeignet": true,
+      "breite": 1920,
+      "hoehe": 1193,
+      "herkunft": "eigenes Bild (Bestand)",
+      "verwendet_in": []
+    }
+  ]
+}
