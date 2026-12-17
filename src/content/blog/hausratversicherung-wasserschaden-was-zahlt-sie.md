@@ -1,6 +1,6 @@
 ---
-title: "Hausratversicherung bei Wasserschaden: Das zahlt sie wirklich"
-metaDescription: "Hausratversicherung oder Gebäudeversicherung? Was bei einem Wasserschaden tatsächlich für Möbel, Elektronik & Co. übernommen wird – und wo die Grenzen liegen."
+title: "Hausratversicherung bei Wasserschaden: Was sie für Möbel & Co. zahlt"
+metaDescription: "Was zahlt die Hausratversicherung bei einem Wasserschaden? Möbel, Elektronik, Kleidung: versicherte Ursachen, typische Ausschlüsse und Tipps zur Meldung."
 pubDate: 2026-10-05
 dateModified: 2026-10-05
 heroImage: "/images/blog/hausratversicherung-haus-lupe.webp"
@@ -15,13 +15,13 @@ sources:
     url: "https://www.gdv.de/resource/blob/73660/df73092b4eef95efd4b80535af61845d/schadenverhuetung-broschuere-leitungswasserschaeden-data.pdf"
 ---
 
-# Hausratversicherung bei Wasserschaden: Das zahlt sie wirklich
+# Hausratversicherung bei Wasserschaden: Was sie für Möbel & Co. zahlt
 
 Die Hausratversicherung übernimmt bei einem Leitungswasserschaden die beschädigten **Einrichtungsgegenstände** – Möbel, Elektronik, Teppiche, Kleidung. Für Schäden am Gebäude selbst, etwa an Wänden, Estrich oder fest verlegten Leitungen, ist dagegen die Gebäudeversicherung zuständig. Welche Versicherung greift, hängt also davon ab, was beschädigt wurde, nicht nur davon, wo der Schaden passiert ist.
 
-## Hausrat oder Gebäude: Wer zahlt was?
+## Was gehört zum Hausrat?
 
-Die Faustregel: Alles, was beim Auszug mitgenommen würde, fällt unter den Hausrat – Möbel, Teppiche, Elektrogeräte, Kleidung, Bücher. Alles, was fest mit dem Gebäude verbunden ist – Estrich, Wände, eingebaute Küche, Fliesen, Leitungen in der Wand – gehört zur Gebäudeversicherung. Bei einem Rohrbruch in der Wohnung sind deshalb oft beide Versicherungen gleichzeitig beteiligt: die Gebäudeversicherung für die Bausubstanz, die Hausratversicherung für das durchnässte Sofa oder den beschädigten Laptop.
+Die Faustregel: Alles, was beim Auszug mitgenommen würde, fällt unter den Hausrat – Möbel, Teppiche, Elektrogeräte, Kleidung, Bücher. Was fest mit dem Gebäude verbunden ist, also Estrich, Wände, Fliesen oder Leitungen in der Wand, übernimmt dagegen die Gebäudeversicherung; was sie im Einzelnen zahlt, lesen Sie im Beitrag [Gebäudeversicherung bei Wasserschaden](/gebaeudeversicherung-bei-wasserschaden-wer-zahlt-was/). Bei einem Rohrbruch sind oft beide beteiligt – dieser Beitrag behandelt nur die Hausratversicherung.
 
 ## Welche Ursachen deckt die Hausratversicherung ab?
 

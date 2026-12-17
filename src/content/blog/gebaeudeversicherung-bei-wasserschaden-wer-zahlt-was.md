@@ -1,13 +1,13 @@
 ---
-title: "Gebäudeversicherung bei Wasserschaden: Wer zahlt was?"
-metaDescription: "Was deckt die Gebäudeversicherung bei einem Wasserschaden ab, was nicht? Leistungsumfang, typische Ausschlüsse und Tipps zur Schadenmeldung."
+title: "Gebäudeversicherung bei Wasserschaden: Was sie am Haus zahlt"
+metaDescription: "Was zahlt die Wohngebäudeversicherung bei einem Wasserschaden am Haus? Leitungen, Estrich, Wände, Trocknung: Leistungen, Ausschlüsse und Selbstbehalt."
 pubDate: 2026-09-28
 heroImage: "/images/bautrocknung/fahrzeug-geraete.jpg"
 ---
 
-# Gebäudeversicherung bei Wasserschaden: Wer zahlt was?
+# Gebäudeversicherung bei Wasserschaden: Was sie am Haus zahlt
 
-Ein Wasserschaden betrifft fast immer zwei Versicherungen gleichzeitig – aber nur eine davon ist für das Gebäude selbst zuständig: die Gebäudeversicherung. Wer genau weiß, was sie abdeckt und was nicht, kann im Schadensfall schneller reagieren und unnötige Diskussionen mit dem Versicherer vermeiden. Dieser Beitrag geht gezielt auf die Gebäudeversicherung ein – ihren Leistungsumfang, typische Ausschlüsse und die Punkte, auf die es bei der Schadenmeldung ankommt.
+Ein Wasserschaden betrifft fast immer zwei Versicherungen gleichzeitig – aber nur eine davon ist für das Gebäude selbst zuständig: die Gebäudeversicherung. Wer genau weiß, was sie abdeckt und was nicht, kann im Schadensfall schneller reagieren und unnötige Diskussionen mit dem Versicherer vermeiden. Dieser Beitrag geht gezielt auf die (Wohn-)Gebäudeversicherung ein – ihren Leistungsumfang, typische Ausschlüsse und die Punkte, auf die es bei der Schadenmeldung ankommt. Was für Möbel, Elektronik und andere Einrichtungsgegenstände gilt, lesen Sie im Beitrag [Hausratversicherung bei Wasserschaden](/hausratversicherung-wasserschaden-was-zahlt-sie/).
 
 ## Was ist überhaupt durch die Gebäudeversicherung abgesichert?
 

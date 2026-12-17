@@ -2,6 +2,15 @@
 
 RewriteEngine On
 
+# Nur eine Adresse für Google: www und http immer auf https://dein-trocknungsteam.de (gegen doppelte Inhalte)
+RewriteCond %{HTTP_HOST} ^www\.dein-trocknungsteam\.de$ [NC]
+RewriteRule ^(.*)$ https://dein-trocknungsteam.de/$1 [R=301,L]
+RewriteCond %{HTTPS} off
+RewriteRule ^(.*)$ https://dein-trocknungsteam.de/$1 [R=301,L]
+
+# Neuss-Stadtseite mit der Startseite zusammengelegt (beide zielten auf dieselben Suchbegriffe)
+RewriteRule ^neuss/?$ / [R=301,L]
+
 # Duplicate/old slug -> current service page
 RewriteRule ^sanierung/?$ /wiederherstellung/ [R=301,L]
 
