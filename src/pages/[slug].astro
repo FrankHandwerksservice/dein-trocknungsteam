@@ -1,9 +1,10 @@
 ---
 import { getCollection } from 'astro:content';
 import BlogLayout from '../layouts/BlogLayout.astro';
+import { leistungFuer, verwandteArtikel } from '../lib/interne-links';
 
 export async function getStaticPaths() {
-// Artikel mit zukünftigem Datum erscheinen erst, wenn ihr Datum erreicht ist (Rebuild jeden Montag)
+// Artikel mit zukünftigem Datum erscheinen erst, wenn ihr Datum erreicht ist (nächtlicher Rebuild)
 const posts = await getCollection('blog', ({ data }) => data.pubDate.valueOf() <= Date.now());
 return posts.map((post) => ({
 params: { slug: post.slug },
@@ -30,7 +31,8 @@ const serviceMap: Record<string, { href: string; label: string }> = {
 "bautrocknung-kosten-was-kostet-die-technische-trocknung": { href: "/bautrocknung/", label: "Bautrocknung" },
 "estrichdaemmschichttrocknung-ablauf-dauer-kosten": { href: "/bautrocknung/", label: "Bautrocknung" },
 };
-const related = serviceMap[post.slug];
+const related = serviceMap[post.slug] ?? leistungFuer(post.data.themen);
+const verwandte = await verwandteArtikel(post.slug, post.data.themen ?? [], 3);
 ---
 <BlogLayout
   title={post.data.title}
@@ -44,6 +46,7 @@ const related = serviceMap[post.slug];
   author={post.data.author}
   authorBio={post.data.authorBio}
   sources={post.data.sources}
+  verwandte={verwandte}
 >
 <Content />
 </BlogLayout>

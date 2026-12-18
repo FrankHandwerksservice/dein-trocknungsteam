@@ -4,6 +4,7 @@ metaDescription: "Wasserleitung eingefroren? Haupthahn zu, Hahn auf, langsam auf
 pubDate: 2026-12-21
 dateModified: 2026-12-21
 heroImage: "/images/archiv/bautrocknung-keller-daemmschichttrocknung.webp"
+themen: ["frost", "soforthilfe", "leckortung", "bautrocknung"]
 author: "Philipp Frank"
 authorBio: "Philipp Frank ist Inhaber der Frank Handwerksservice GmbH (Dein Trocknungsteam) und seit über 10 Jahren auf Leckortung und Bautrocknung im Rhein-Kreis Neuss spezialisiert. Sein Betrieb ist in die Handwerksrolle eingetragen."
 sources:

@@ -23,6 +23,11 @@ const {
 } = Astro.props;
 
 const pageUrl = new URL(Astro.url.pathname, Astro.site).toString();
+// Eigene Leistungsseiten für einzelne Städte (interne Verlinkung)
+const ortsleistungen: Record<string, { href: string; label: string }[]> = {
+  '/dusseldorf/': [{ href: '/leckortung/duesseldorf/', label: 'Leckortung in Düsseldorf' }],
+};
+const eigeneLeistungen = ortsleistungen[Astro.url.pathname] ?? [];
 const homeUrl = new URL('/', Astro.site).toString();
 
 const breadcrumbJsonLd = JSON.stringify({
@@ -100,6 +105,9 @@ const breadcrumbJsonLd = JSON.stringify({
   <div class="container">
     <h2>Unsere Leistungen</h2>
     <ServicesGrid />
+    {eigeneLeistungen.length > 0 && (
+      <p class="orts-leistungen">Speziell für {name}: {eigeneLeistungen.map((l, i) => (<>{i > 0 && ' · '}<a href={l.href}>{l.label}</a></>))}</p>
+    )}
   </div>
 </section>
 

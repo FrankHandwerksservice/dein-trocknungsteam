@@ -4,6 +4,7 @@ metaDescription: "Wasser unter dem Estrich? Die Estrichdämmschichttrocknung ent
 pubDate: 2026-10-05
 dateModified: 2026-10-05
 heroImage: "/images/leckortung/messtechnik.webp"
+themen: ["bautrocknung", "estrich", "kosten"]
 author: "Philipp Frank"
 authorBio: "Philipp Frank ist Inhaber der Frank Handwerksservice GmbH (Dein Trocknungsteam) und seit über 10 Jahren auf Leckortung und Bautrocknung im Rhein-Kreis Neuss spezialisiert. Sein Betrieb ist in die Handwerksrolle eingetragen."
 sources:
@@ -17,7 +18,7 @@ sources:
 
 # Estrichdämmschichttrocknung: Ablauf, Dauer und Kosten
 
-Eine Estrichdämmschichttrocknung entfernt Feuchtigkeit, die unter den Estrich in die Dämmschicht eingedrungen ist – meist nach einem Rohrbruch, einer undichten Fußbodenheizung oder länger unbemerkter Leckage. Sie kommt ohne großflächiges Aufstemmen aus und dauert je nach Estrichtyp und Schadensumfang mehrere Tage bis zu einigen Wochen.
+Eine Estrichdämmschichttrocknung entfernt Feuchtigkeit, die unter den Estrich in die Dämmschicht eingedrungen ist – meist nach einem Rohrbruch, einer undichten [Fußbodenheizung](/leckortung-fussbodenheizung/) oder länger unbemerkter Leckage. Sie kommt ohne großflächiges Aufstemmen aus und dauert je nach Estrichtyp und Schadensumfang mehrere Tage bis zu einigen Wochen.
 
 ## Was ist eine Estrichdämmschichttrocknung?
 
@@ -45,11 +46,11 @@ Die Dauer hängt stark vom Estrichtyp ab: Zementestrich speichert Feuchtigkeit l
 - **Trocknungsdauer und Gerätelaufzeit** – Gerätemiete und Stromverbrauch steigen mit der benötigten Zeit.
 - **Nachbehandlung** – je nach Befund kann eine zusätzliche Desinfektion der Dämmschicht notwendig sein.
 
-Bei einem versicherten Leitungswasserschaden übernimmt in der Regel die Gebäudeversicherung auch die Kosten der Estrichdämmschichttrocknung, analog zur klassischen Bautrocknung.
+Bei einem versicherten Leitungswasserschaden übernimmt in der Regel die [Gebäudeversicherung](/gebaeudeversicherung-bei-wasserschaden-wer-zahlt-was/) auch die Kosten der Estrichdämmschichttrocknung, analog zur klassischen Bautrocknung.
 
 ## Risiken bei unsachgemäßer Trocknung
 
-Wird die Dämmschicht nur oberflächlich oder zu kurz getrocknet, bleibt häufig Restfeuchte zurück, die von außen nicht erkennbar ist. Das begünstigt Schimmelbildung unter dem Estrich und kann die Dämmwirkung dauerhaft beeinträchtigen. Deshalb gehören eine genaue Kartierung der Feuchtigkeit vor Beginn und regelmäßige Kontrollmessungen während der gesamten Maßnahme zu einer fachgerechten Dämmschichttrocknung.
+Wird die Dämmschicht nur oberflächlich oder zu kurz getrocknet, bleibt häufig Restfeuchte zurück, die von außen nicht erkennbar ist. Das begünstigt Schimmelbildung [unter dem Estrich](/wasserschaden-unter-dem-estrich/) und kann die Dämmwirkung dauerhaft beeinträchtigen. Deshalb gehören eine genaue Kartierung der Feuchtigkeit vor Beginn und regelmäßige Kontrollmessungen während der gesamten Maßnahme zu einer fachgerechten Dämmschichttrocknung.
 
 ## Fazit
 

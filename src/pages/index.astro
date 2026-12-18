@@ -3,6 +3,8 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import CallButton from '../components/CallButton.astro';
 import ServicesGrid from '../components/ServicesGrid.astro';
 import TrustBadges from '../components/TrustBadges.astro';
+import { veroeffentlichteArtikel } from '../lib/interne-links';
+const neuesteArtikel = (await veroeffentlichteArtikel()).slice(0, 3);
 
 const steps = [
   { title: "Anruf & Ersteinschätzung", text: "Sie schildern den Schaden, wir geben eine erste fachliche Einschätzung und vereinbaren einen kurzfristigen Termin." },
@@ -56,6 +58,24 @@ const stats = [
     <div class="container">
       <h2 class="text-center">Unsere Leistungen, die sichtbare Erfolge liefern</h2>
       <ServicesGrid />
+    </div>
+  </section>
+
+
+  <section class="section" id="neuss-im-detail">
+    <div class="container">
+      <h2>Unsere Leistungen in Neuss im Detail</h2>
+      <ul class="home-links">
+        <li><a href="/wasserschaden-neuss/">Wasserschaden in Neuss – Soforthilfe und Ablauf</a></li>
+        <li><a href="/leckortung/neuss/">Leckortung in Neuss</a></li>
+        <li><a href="/bautrocknung/neuss/">Bautrocknung in Neuss</a></li>
+        <li><a href="/einsatzgebiete/">Alle Einsatzgebiete rund um Neuss</a></li>
+      </ul>
+      <h2>Aktuelle Ratgeber</h2>
+      <ul class="home-links">
+        {neuesteArtikel.map((p) => (<li><a href={`/${p.slug}/`}>{p.data.title}</a></li>))}
+        <li><a href="/blog/">Alle Ratgeber im Blog</a></li>
+      </ul>
     </div>
   </section>
 
@@ -125,6 +145,8 @@ const stats = [
   </section>
 
 <style>
+.home-links { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: .5rem 2rem; padding-left: 1.2rem; margin-bottom: 2rem; }
+.home-links a { color: var(--color-accent); font-weight: 600; }
 .hero {
   padding: 4rem 0 3rem;
   background: linear-gradient(180deg, var(--color-surface), var(--color-bg));

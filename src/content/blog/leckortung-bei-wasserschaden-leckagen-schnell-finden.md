@@ -3,11 +3,12 @@ title: "Leckortung bei Wasserschaden"
 metaDescription: "Feuchte Stelle, muffiger Geruch, steigende Wasserrechnung? So funktioniert professionelle Leckortung – Methoden, Ablauf und realistische Kosten."
 pubDate: 2026-05-22
 heroImage: "/images/leckortung/messtechnik.webp"
+themen: ["leckortung", "soforthilfe"]
 ---
 
 # Leckortung bei Wasserschaden: Leckagen schnell finden, Folgeschäden vermeiden
 
-Ein Wasserschaden beginnt oft unscheinbar: eine feuchte Stelle an der Decke, ein muffiger Geruch im Bad oder aufgequollene Böden nach einem versteckten Leck. Dieser Leitfaden zeigt, wie professionelle Leckortung funktioniert, welche Methoden sinnvoll sind und welche Kosten realistisch sind.
+Ein Wasserschaden beginnt oft unscheinbar: eine feuchte Stelle an der Decke, ein muffiger Geruch im Bad oder aufgequollene Böden nach einem versteckten Leck. Dieser Leitfaden zeigt, wie professionelle [Leckortung](/leckortung/) funktioniert, welche Methoden sinnvoll sind und welche Kosten realistisch sind.
 
 ## Warum präzise Leckortung so wichtig ist
 
@@ -42,7 +43,7 @@ Bei Verdacht zählt Tempo: Eine frühzeitige Leckortung ermöglicht eine gezielt
 
 Alle Verfahren verfolgen dasselbe Ziel: den Leckort finden, ohne unnötig viel zu öffnen. Bei mehreren möglichen Undichtigkeiten oder verzweigten Netzen kombinieren Fachleute verschiedene Geräte.
 
-**Thermografie:** Wärmebildkameras machen Temperaturunterschiede an Oberflächen sichtbar. Bei Warmwasser- oder Heizungsrohren zeigt austretendes Wasser eine kalte oder warme Spur – berührungslos, schnell und ideal, bevor Bohrungen im Estrich gesetzt werden.
+**Thermografie:** Wärmebildkameras machen Temperaturunterschiede an Oberflächen sichtbar. Bei Warmwasser- oder Heizungsrohren zeigt austretendes Wasser eine kalte oder warme Spur – berührungslos, schnell und ideal, bevor Bohrungen [im Estrich](/wasserschaden-unter-dem-estrich/) gesetzt werden.
 
 **Akustische Leckortung und Korrelation:** Austretendes Wasser erzeugt Schall und Vibrationen. Bei der Korrelationsmethode misst die Technik Laufzeitunterschiede zwischen zwei Punkten und nähert sich so der Schadstelle an – besonders geeignet für metallische Leitungen und lange Strecken.
 
@@ -58,7 +59,7 @@ Zerstörungsfrei heißt: keine Öffnung. Zerstörungsarm heißt: nur wenige gezi
 
 ## Kosten einer Leckortung und wer sie übernimmt
 
-Die Kosten hängen von Aufwand, Gebäudetyp, Zugänglichkeit und eingesetzter Technik ab und lassen sich deshalb nur nach einer Ersteinschätzung vor Ort seriös beziffern. Sofern im Leistungsumfang enthalten, kann die Gebäudeversicherung diese Kosten übernehmen. Prüfen Sie die Bedingungen, holen Sie Freigaben ein und dokumentieren Sie Rechnungen, Fotos und Berichte.
+Die Kosten hängen von Aufwand, Gebäudetyp, Zugänglichkeit und eingesetzter Technik ab und lassen sich deshalb nur nach einer Ersteinschätzung vor Ort seriös beziffern. Sofern im Leistungsumfang enthalten, kann die [Gebäudeversicherung](/gebaeudeversicherung-bei-wasserschaden-wer-zahlt-was/) diese Kosten übernehmen. Prüfen Sie die Bedingungen, holen Sie Freigaben ein und dokumentieren Sie Rechnungen, Fotos und Berichte.
 
 Sehr günstige Angebote sparen oft an Qualifikation, aktueller Messtechnik oder Dokumentation – Risiken sind falsche Markierungen, unnötiges Aufstemmen, übersehene Leckagen und im Zweifel Ärger mit der Versicherung. Eine fachgerechte Leckortung ist meist günstiger als eine spätere Komplettsanierung, die durch übersehene Feuchtigkeit nötig wird.
 

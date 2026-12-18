@@ -3,11 +3,12 @@ title: "Warum ein Ventilator nicht ausreicht"
 metaDescription: "Nach Rohrbruch oder Hochwasser reicht Lüften allein nicht aus. Warum professionelle Bautrocknungsgeräte nötig sind und wie der Prozess abläuft."
 pubDate: 2026-05-04
 heroImage: "/images/bautrocknung/trocknungsgeraet-detail.webp"
+themen: ["bautrocknung"]
 ---
 
 # Effiziente Bautrocknung: Warum der einfache Ventilator nicht ausreicht
 
-Nach einem Rohrbruch oder Hochwasser reicht es nicht aus, nur die Fenster zu öffnen oder einen Haushaltsventilator aufzustellen. Feuchtigkeit zieht tief in den Beton und die Dämmschichten unter dem Estrich – Bereiche, die ein normaler Luftzug gar nicht erreicht. Ohne professionelle Bautrocknung bleibt diese Restfeuchte im Gebäude und führt unweigerlich zu Schimmel und muffigen Gerüchen.
+Nach einem Rohrbruch oder Hochwasser reicht es nicht aus, nur die Fenster zu öffnen oder einen Haushaltsventilator aufzustellen. Feuchtigkeit zieht tief in den Beton und die Dämmschichten [unter dem Estrich](/wasserschaden-unter-dem-estrich/) – Bereiche, die ein normaler Luftzug gar nicht erreicht. Ohne professionelle [Bautrocknung](/bautrocknung/) bleibt diese Restfeuchte im Gebäude und führt unweigerlich zu Schimmel und muffigen Gerüchen.
 
 ## Warum ein Ventilator nicht ausreicht
 

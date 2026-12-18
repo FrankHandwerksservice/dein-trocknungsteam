@@ -5,7 +5,7 @@ import CallButton from '../components/CallButton.astro';
 import CityLinkGrid from '../components/CityLinkGrid.astro';
 import FaqAccordion from '../components/FaqAccordion.astro';
 
-const { title, heroSubtitle, metaDescription, heroImage, techniquesHeading, techniquesImage, techniques, cities, citiesHeading, citiesIntro, faq, serviceType, relatedPosts } = Astro.props;
+const { title, heroSubtitle, metaDescription, heroImage, techniquesHeading, techniquesImage, techniques, cities, citiesHeading, citiesIntro, faq, serviceType, relatedPosts, ortsseiten = [] } = Astro.props;
 
 const pageUrl = new URL(Astro.url.pathname, Astro.site).toString();
 const homeUrl = new URL('/', Astro.site).toString();
@@ -105,10 +105,21 @@ const combinedJsonLd = JSON.stringify(jsonLdBlocks);
     </div>
   </section>
 
+  {ortsseiten.length > 0 && (
+    <section class="section">
+      <div class="container">
+        <h2>{serviceType} direkt vor Ort</h2>
+        <ul class="ortsseiten-links">
+          {ortsseiten.map((o: { href: string; label: string }) => (<li><a href={o.href}>{o.label}</a></li>))}
+        </ul>
+      </div>
+    </section>
+  )}
+
   {relatedPosts && relatedPosts.length > 0 && (
     <section class="section section-alt">
       <div class="container">
-        <h2>Weiterführende Artikel</h2>
+        <h2>Ratgeber zum Thema {serviceType}</h2>
         <div class="grid-3 related-posts">
           {relatedPosts.map((p: { slug: string; title: string; excerpt: string }) => (
             <a href={`/${p.slug}/`} class="card related-post-card">
@@ -141,6 +152,8 @@ const combinedJsonLd = JSON.stringify(jsonLdBlocks);
   )}
 
   <style>
+.ortsseiten-links { display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; padding-left: 1.2rem; }
+.ortsseiten-links a { color: var(--color-accent); font-weight: 600; }
     .hero {
       padding: 3.5rem 0 2.5rem;
       background: linear-gradient(180deg, var(--color-surface), var(--color-bg));

@@ -3,6 +3,7 @@ title: "Wasserschaden unter dem Estrich"
 metaDescription: "Von oben wirkt der Boden trocken, darunter sammelt sich Wasser: So erkennen Sie einen Wasserschaden unter dem Estrich rechtzeitig."
 pubDate: 2026-05-23
 heroImage: "/images/bautrocknung/trocknungsgeraet-flur.webp"
+themen: ["estrich", "bautrocknung", "leckortung"]
 ---
 
 # Wasserschaden unter dem Estrich: 7 Anzeichen, die oft übersehen werden
@@ -11,7 +12,7 @@ Ein Wasserschaden unter dem Estrich ist tückisch: Von oben wirkt der Boden troc
 
 ## Warum schnelle Reaktion so wichtig ist
 
-Typische Ursachen sind Rohrbruch, undichte Leitungen, defekte Wasserleitungen oder eindringendes Wasser aus dem Keller. Eine schnelle Reaktion ist entscheidend, um weitere Schäden zu verhindern. Dein Trocknungsteam unterstützt Hausbesitzer im Rhein-Kreis Neuss mit Leckortung, Estrichtrocknung, Schimmelsanierung, Reparaturen und der Abwicklung mit der Versicherung.
+Typische Ursachen sind Rohrbruch, undichte Leitungen, defekte Wasserleitungen oder eindringendes Wasser aus dem Keller. Eine schnelle Reaktion ist entscheidend, um weitere Schäden zu verhindern. Dein Trocknungsteam unterstützt Hausbesitzer im Rhein-Kreis Neuss mit [Leckortung](/leckortung/), Estrichtrocknung, Schimmelsanierung, Reparaturen und der Abwicklung mit der Versicherung.
 
 ## Die 7 Anzeichen für Wasser unter dem Estrich
 
@@ -81,7 +82,7 @@ Nach der Trocknung prüfen wir Estrich, Risse, Hohlstellen, Fliesen, Parkett, Vi
 
 ## Wer zahlt beim Wasserschaden unter dem Estrich?
 
-Bei einem Wasserschaden übernehmen verschiedene Versicherungen unterschiedliche Kosten, abhängig von den Bedingungen des Versicherungsvertrags: Leitungswasser betrifft meist die Wohngebäudeversicherung, Hausrat betrifft Möbel und bewegliche Geräte, Haftpflicht greift je nach Verursacher. Eine umfassende Schadensdokumentation mit Fotos und Rechnungen ist notwendig, um beim Versicherer eine Meldung zu machen und die Kostenübernahme zu sichern.
+Bei einem Wasserschaden übernehmen verschiedene Versicherungen unterschiedliche Kosten, abhängig von den Bedingungen des Versicherungsvertrags: Leitungswasser betrifft meist die [Wohngebäudeversicherung](/gebaeudeversicherung-bei-wasserschaden-wer-zahlt-was/), Hausrat betrifft Möbel und bewegliche Geräte, Haftpflicht greift je nach Verursacher. Eine umfassende Schadensdokumentation mit Fotos und Rechnungen ist notwendig, um beim Versicherer eine Meldung zu machen und die Kostenübernahme zu sichern.
 
 ## Vorbeugung
 

@@ -4,6 +4,7 @@ metaDescription: "Wasserschaden entdeckt? Zuerst Wasser abstellen und Strom sich
 pubDate: 2026-10-05
 dateModified: 2026-10-05
 heroImage: "/images/bautrocknung/trocknungsgeraet-flur.webp"
+themen: ["soforthilfe", "versicherung"]
 author: "Philipp Frank"
 authorBio: "Philipp Frank ist Inhaber der Frank Handwerksservice GmbH (Dein Trocknungsteam) und seit über 10 Jahren auf Leckortung und Bautrocknung im Rhein-Kreis Neuss spezialisiert. Sein Betrieb ist in die Handwerksrolle eingetragen."
 sources:
@@ -17,7 +18,7 @@ sources:
 
 # Wasserschaden – was tun? Die ersten Schritte nach Rohrbruch und Leckage
 
-Bei einem Wasserschaden zählt jede Minute: Stellen Sie zuerst die Hauptwasserzufuhr ab und sichern Sie elektrische Geräte im betroffenen Bereich. Informieren Sie anschließend einen Fachbetrieb für Leckortung und Bautrocknung sowie Ihre Versicherung, damit die Ursache gefunden und der Schaden fachgerecht behoben wird.
+Bei einem Wasserschaden zählt jede Minute: Stellen Sie zuerst die Hauptwasserzufuhr ab und sichern Sie elektrische Geräte im betroffenen Bereich. Informieren Sie anschließend einen Fachbetrieb für [Leckortung](/leckortung/) und [Bautrocknung](/bautrocknung/) sowie Ihre Versicherung, damit die Ursache gefunden und der Schaden fachgerecht behoben wird.
 
 ## Die wichtigsten Sofortmaßnahmen – Schritt für Schritt
 
@@ -42,7 +43,7 @@ Eine lückenlose Dokumentation entscheidet oft darüber, wie reibungslos die Ver
 
 - Datum und Uhrzeit, zu der der Schaden entdeckt wurde
 - Fotos und kurze Videos aller betroffenen Räume, Wände und Böden
-- vermutete Ursache (Rohrbruch, Fußbodenheizung, Waschmaschine, Nachbarwohnung)
+- vermutete Ursache (Rohrbruch, [Fußbodenheizung](/leckortung-fussbodenheizung/), Waschmaschine, Nachbarwohnung)
 - bereits ergriffene Sofortmaßnahmen
 
 Melden Sie den Schaden Ihrer Versicherung möglichst noch am selben Tag – eine verspätete Meldung kann die Regulierung verzögern.

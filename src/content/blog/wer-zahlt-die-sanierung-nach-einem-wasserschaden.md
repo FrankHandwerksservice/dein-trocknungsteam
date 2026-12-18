@@ -3,6 +3,7 @@ title: "Sanierung nach Wasserschaden: Wer zahlt?"
 metaDescription: "Estrich, Putz, Tapeten, Bodenbeläge: Wer übernimmt die Kosten der Sanierung nach der Bautrocknung? Wir erklären Zuständigkeiten und Versicherungsfragen."
 pubDate: 2026-09-21
 heroImage: "/images/sanierung/bodenverlegung.webp"
+themen: ["sanierung", "versicherung", "kosten"]
 ---
 
 # Wer zahlt die Sanierung nach einem Wasserschaden?
@@ -29,7 +30,7 @@ Voraussetzung ist auch hier, dass der Schaden plötzlich und unvorhergesehen ent
 
 ## Was übernimmt die Hausratversicherung bei der Sanierung?
 
-Die **Hausratversicherung** ist nicht für bauliche Sanierungsarbeiten zuständig, sondern für bewegliche Gegenstände: Möbel, Teppiche, Elektrogeräte, Kleidung. Wurden durch den Wasserschaden Einrichtungsgegenstände beschädigt, werden diese über die Hausratversicherung ersetzt – die eigentliche Bausubstanz-Sanierung läuft separat über die Gebäudeversicherung.
+Die **Hausratversicherung** ist nicht für bauliche Sanierungsarbeiten zuständig, sondern für bewegliche Gegenstände: Möbel, Teppiche, Elektrogeräte, Kleidung. Wurden durch den Wasserschaden Einrichtungsgegenstände beschädigt, werden diese über die [Hausratversicherung](/hausratversicherung-wasserschaden-was-zahlt-sie/) ersetzt – die eigentliche Bausubstanz-Sanierung läuft separat über die [Gebäudeversicherung](/gebaeudeversicherung-bei-wasserschaden-wer-zahlt-was/).
 
 Ein Beispiel aus der Praxis: Nach einem Rohrbruch muss der Laminatboden komplett erneuert werden (Gebäudeversicherung), während ein durchnässtes Sofa über die Hausratversicherung reguliert wird.
 
@@ -54,7 +55,7 @@ Wird ohne Rücksprache mit der Versicherung saniert, besteht das Risiko, dass ei
 
 ## Warum Trocknung und Sanierung aus einer Hand sinnvoll ist
 
-Weil Trocknungsprotokolle direkt die Grundlage für die Sanierungsfreigabe der Versicherung bilden, sparen Sie sich unnötige Abstimmungsschleifen, wenn derselbe Betrieb beide Schritte übernimmt. Statt mehrere Gewerke einzeln zu koordinieren und Nachweise zusammenzutragen, erhalten Sie eine durchgehende Dokumentation von der ersten Leckortung bis zum neuen Bodenbelag. Mehr dazu lesen Sie in unserem Beitrag zur [Wasserschadensanierung aus einer Hand](/wasserschaden-sanierung-aus-einer-hand-vom-leck-bis-zum-neuen-anstrich/).
+Weil Trocknungsprotokolle direkt die Grundlage für die Sanierungsfreigabe der Versicherung bilden, sparen Sie sich unnötige Abstimmungsschleifen, wenn derselbe Betrieb beide Schritte übernimmt. Statt mehrere Gewerke einzeln zu koordinieren und Nachweise zusammenzutragen, erhalten Sie eine durchgehende Dokumentation von der ersten [Leckortung](/leckortung/) bis zum neuen Bodenbelag. Mehr dazu lesen Sie in unserem Beitrag zur [Wasserschadensanierung aus einer Hand](/wasserschaden-sanierung-aus-einer-hand-vom-leck-bis-zum-neuen-anstrich/).
 
 ## Fazit
 

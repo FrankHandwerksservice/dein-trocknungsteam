@@ -4,6 +4,7 @@ metaDescription: "Was kostet eine Leckortung und wer übernimmt die Kosten? Prei
 pubDate: 2026-10-05
 dateModified: 2026-10-05
 heroImage: "/images/leckortung/thermografie.webp"
+themen: ["leckortung", "kosten", "versicherung"]
 author: "Philipp Frank"
 authorBio: "Philipp Frank ist Inhaber der Frank Handwerksservice GmbH (Dein Trocknungsteam) und seit über 10 Jahren auf Leckortung und Bautrocknung im Rhein-Kreis Neuss spezialisiert. Sein Betrieb ist in die Handwerksrolle eingetragen."
 sources:
@@ -17,7 +18,7 @@ sources:
 
 # Leckortung Kosten: Was kostet die Lecksuche und wer zahlt?
 
-Die Kosten einer Leckortung hängen vor allem von der Zugänglichkeit der Leitung und dem nötigen Messaufwand ab und lassen sich deshalb nur nach einer Einschätzung vor Ort seriös beziffern. Liegt ein versicherter Leitungswasserschaden vor, übernimmt in der Regel die Gebäudeversicherung die Kosten der Lecksuche.
+Die Kosten einer [Leckortung](/leckortung/) hängen vor allem von der Zugänglichkeit der Leitung und dem nötigen Messaufwand ab und lassen sich deshalb nur nach einer Einschätzung vor Ort seriös beziffern. Liegt ein versicherter Leitungswasserschaden vor, übernimmt in der Regel die [Gebäudeversicherung](/gebaeudeversicherung-bei-wasserschaden-wer-zahlt-was/) die Kosten der Lecksuche.
 
 ## Was kostet eine Leckortung im Überblick?
 
@@ -33,7 +34,7 @@ In der Branche sind je nach Aufwand, Verfahren und Zugänglichkeit unterschiedli
 
 ## Übernimmt die Versicherung die Kosten der Leckortung?
 
-Bei einem versicherten Leitungswasserschaden – etwa durch Rohrbruch, eine undichte Heizungsleitung oder eine defekte Fußbodenheizung – übernimmt in der Regel die **Gebäudeversicherung** die Kosten der Leckortung, sofern der Schaden plötzlich und unvorhergesehen eingetreten ist. Das gilt auch dann, wenn die Ortung selbst kein Leck findet, sofern begründeter Verdacht auf einen versicherten Schaden bestand. Eine lückenlose Dokumentation durch den Fachbetrieb erleichtert die Abrechnung mit dem Versicherer erheblich.
+Bei einem versicherten Leitungswasserschaden – etwa durch Rohrbruch, eine undichte Heizungsleitung oder eine defekte [Fußbodenheizung](/leckortung-fussbodenheizung/) – übernimmt in der Regel die **Gebäudeversicherung** die Kosten der Leckortung, sofern der Schaden plötzlich und unvorhergesehen eingetreten ist. Das gilt auch dann, wenn die Ortung selbst kein Leck findet, sofern begründeter Verdacht auf einen versicherten Schaden bestand. Eine lückenlose Dokumentation durch den Fachbetrieb erleichtert die Abrechnung mit dem Versicherer erheblich.
 
 ## Wann zahlen Sie die Leckortung selbst?
 

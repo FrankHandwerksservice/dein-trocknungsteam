@@ -4,6 +4,7 @@ metaDescription: "Bautrockner mieten: Was kostet die Miete pro Tag, wie viel Str
 pubDate: 2026-10-12
 dateModified: 2026-10-12
 heroImage: "/images/bautrocknung/trocknungsgeraet-flur.webp"
+themen: ["bautrocknung", "kosten"]
 author: "Philipp Frank"
 authorBio: "Philipp Frank ist Inhaber der Frank Handwerksservice GmbH (Dein Trocknungsteam) und seit über 10 Jahren auf Leckortung und Bautrocknung im Rhein-Kreis Neuss spezialisiert. Sein Betrieb ist in die Handwerksrolle eingetragen."
 sources:

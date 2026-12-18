@@ -3,6 +3,7 @@ title: "Gebäudeversicherung bei Wasserschaden: Was sie am Haus zahlt"
 metaDescription: "Was zahlt die Wohngebäudeversicherung bei einem Wasserschaden am Haus? Leitungen, Estrich, Wände, Trocknung: Leistungen, Ausschlüsse und Selbstbehalt."
 pubDate: 2026-09-28
 heroImage: "/images/bautrocknung/fahrzeug-geraete.jpg"
+themen: ["versicherung", "sanierung"]
 ---
 
 # Gebäudeversicherung bei Wasserschaden: Was sie am Haus zahlt
@@ -13,9 +14,9 @@ Ein Wasserschaden betrifft fast immer zwei Versicherungen gleichzeitig – aber 
 
 Die Gebäudeversicherung schützt die fest mit dem Gebäude verbundenen Bestandteile: Wände, Decken, Estrich, Dämmung, fest verlegte Bodenbeläge, Sanitäranlagen und fest installierte Leitungen. Bei einem Wasserschaden durch einen versicherten Leitungswasserschaden übernimmt sie in der Regel:
 
-- die Leckortung zur Ursachenfindung
+- die [Leckortung](/leckortung/) zur Ursachenfindung
 - Notreparaturen an der defekten Leitung
-- die Bautrocknung inklusive Dämmschichttrocknung
+- die [Bautrocknung](/bautrocknung/) inklusive Dämmschichttrocknung
 - die Wiederherstellung beschädigter Bauteile (Putz, Estrich, Bodenbeläge, Malerarbeiten)
 
 Nicht abgedeckt sind dagegen bewegliche Gegenstände wie Möbel, Elektrogeräte oder Teppiche – dafür ist die Hausratversicherung zuständig. Wie beide Versicherungen im Detail zusammenspielen, haben wir in unserem Beitrag [Wer zahlt die Bautrocknung?](/wer-zahlt-die-bautrocknung-nach-einem-wasserschaden/) beschrieben.

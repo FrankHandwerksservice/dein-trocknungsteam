@@ -4,6 +4,7 @@ metaDescription: "Was zahlt die Hausratversicherung bei einem Wasserschaden? Mö
 pubDate: 2026-10-05
 dateModified: 2026-10-05
 heroImage: "/images/blog/hausratversicherung-haus-lupe.webp"
+themen: ["versicherung"]
 author: "Philipp Frank"
 authorBio: "Philipp Frank ist Inhaber der Frank Handwerksservice GmbH (Dein Trocknungsteam) und seit über 10 Jahren auf Leckortung und Bautrocknung im Rhein-Kreis Neuss spezialisiert. Sein Betrieb ist in die Handwerksrolle eingetragen."
 sources:

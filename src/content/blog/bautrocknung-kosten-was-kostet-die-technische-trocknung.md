@@ -4,6 +4,7 @@ metaDescription: "Was kostet eine Bautrocknung? Die wichtigsten Preisfaktoren �
 pubDate: 2026-10-05
 dateModified: 2026-10-05
 heroImage: "/images/bautrocknung/trocknungsgeraet-detail.webp"
+themen: ["bautrocknung", "kosten"]
 author: "Philipp Frank"
 authorBio: "Philipp Frank ist Inhaber der Frank Handwerksservice GmbH (Dein Trocknungsteam) und seit über 10 Jahren auf Leckortung und Bautrocknung im Rhein-Kreis Neuss spezialisiert. Sein Betrieb ist in die Handwerksrolle eingetragen."
 sources:
@@ -17,7 +18,7 @@ sources:
 
 # Bautrocknung Kosten: Was kostet die technische Trocknung?
 
-Die Kosten einer Bautrocknung hängen vor allem von der betroffenen Fläche, dem Durchfeuchtungsgrad, der Anzahl der benötigten Geräte und der Trocknungsdauer ab. Bei einem versicherten Leitungswasserschaden übernimmt in der Regel die Gebäudeversicherung diese Kosten, einschließlich der Gerätemiete und des Stromverbrauchs.
+Die Kosten einer Bautrocknung hängen vor allem von der betroffenen Fläche, dem Durchfeuchtungsgrad, der Anzahl der benötigten Geräte und der Trocknungsdauer ab. Bei einem versicherten Leitungswasserschaden übernimmt in der Regel die [Gebäudeversicherung](/gebaeudeversicherung-bei-wasserschaden-wer-zahlt-was/) diese Kosten, einschließlich der Gerätemiete und des Stromverbrauchs.
 
 ## Die Preisfaktoren im Überblick
 
@@ -34,7 +35,7 @@ Um die Preistreiber greifbarer zu machen, ein rein illustratives Beispiel ohne B
 
 ## Wer zahlt die Bautrocknung?
 
-Bei einem versicherten Leitungswasserschaden – etwa durch Rohrbruch, eine undichte Heizungsleitung oder eine defekte Fußbodenheizung – übernimmt in der Regel die **Gebäudeversicherung** die Kosten der Bautrocknung einschließlich Gerätemiete und Stromverbrauch. Für beschädigte Einrichtungsgegenstände ist dagegen die Hausratversicherung zuständig. In der Mietwohnung organisiert und bezahlt meist der Vermieter die Trocknung am Gebäude, sofern der Mieter den Schaden nicht selbst verursacht hat. Mehr dazu lesen Sie in unserem Beitrag [Wer zahlt die Bautrocknung nach einem Wasserschaden?](/wer-zahlt-die-bautrocknung-nach-einem-wasserschaden/)
+Bei einem versicherten Leitungswasserschaden – etwa durch Rohrbruch, eine undichte Heizungsleitung oder eine defekte [Fußbodenheizung](/leckortung-fussbodenheizung/) – übernimmt in der Regel die **Gebäudeversicherung** die Kosten der Bautrocknung einschließlich Gerätemiete und Stromverbrauch. Für beschädigte Einrichtungsgegenstände ist dagegen die [Hausratversicherung](/hausratversicherung-wasserschaden-was-zahlt-sie/) zuständig. In der Mietwohnung organisiert und bezahlt meist der Vermieter die Trocknung am Gebäude, sofern der Mieter den Schaden nicht selbst verursacht hat. Mehr dazu lesen Sie in unserem Beitrag [Wer zahlt die Bautrocknung nach einem Wasserschaden?](/wer-zahlt-die-bautrocknung-nach-einem-wasserschaden/)
 
 ## Wie Sie die Kosten in einem vertretbaren Rahmen halten
 

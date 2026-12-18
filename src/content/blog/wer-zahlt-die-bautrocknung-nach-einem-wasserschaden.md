@@ -3,6 +3,7 @@ title: "Wer zahlt die Bautrocknung?"
 metaDescription: "Gebäude- oder Hausratversicherung? Wir erklären, wer nach einem Wasserschaden für Leckortung, Bautrocknung und Sanierung aufkommt."
 pubDate: 2026-06-03
 heroImage: "/images/bautrocknung/trocknungsgeraet-wand.jpg"
+themen: ["bautrocknung", "versicherung", "kosten"]
 ---
 
 # Wer zahlt die Bautrocknung nach einem Wasserschaden?
@@ -11,7 +12,7 @@ Ein Wasserschaden kommt meist unerwartet und verursacht schnell hohe Kosten. Neb
 
 ## Warum ist eine Bautrocknung nach einem Wasserschaden notwendig?
 
-Wasser dringt häufig nicht nur in sichtbare Bereiche ein, sondern verteilt sich auch im Estrich, in der Dämmschicht, in Wänden oder Decken. Selbst wenn die Oberfläche bereits trocken erscheint, kann sich weiterhin Feuchtigkeit im Bauteil befinden. Eine professionelle Bautrocknung ist deshalb wichtig, um:
+Wasser dringt häufig nicht nur in sichtbare Bereiche ein, sondern verteilt sich auch [im Estrich](/wasserschaden-unter-dem-estrich/), in der Dämmschicht, in Wänden oder Decken. Selbst wenn die Oberfläche bereits trocken erscheint, kann sich weiterhin Feuchtigkeit im Bauteil befinden. Eine professionelle Bautrocknung ist deshalb wichtig, um:
 
 - Schimmelbildung zu verhindern
 - die Bausubstanz zu schützen
@@ -35,13 +36,13 @@ Die Versicherung übernimmt dabei häufig Leckortung, Notreparaturen, Bautrocknu
 
 ## Welche Rolle spielt die Gebäudeversicherung?
 
-Die Gebäudeversicherung schützt die fest mit dem Gebäude verbundenen Bestandteile: Wände, Decken, Estrich, Dämmung, fest verlegte Bodenbeläge und technische Gebäudeteile. Ist beispielsweise eine Wasserleitung in der Wand oder im Boden defekt, übernimmt die Gebäudeversicherung in vielen Fällen die Kosten für die notwendige Bautrocknung. Wichtig: Der Schaden sollte möglichst früh gemeldet werden – je schneller die Versicherung informiert wird, desto reibungsloser läuft die Regulierung häufig ab.
+Die [Gebäudeversicherung](/gebaeudeversicherung-bei-wasserschaden-wer-zahlt-was/) schützt die fest mit dem Gebäude verbundenen Bestandteile: Wände, Decken, Estrich, Dämmung, fest verlegte Bodenbeläge und technische Gebäudeteile. Ist beispielsweise eine Wasserleitung in der Wand oder im Boden defekt, übernimmt die Gebäudeversicherung in vielen Fällen die Kosten für die notwendige Bautrocknung. Wichtig: Der Schaden sollte möglichst früh gemeldet werden – je schneller die Versicherung informiert wird, desto reibungsloser läuft die Regulierung häufig ab.
 
 ## Wann zahlt die Hausratversicherung?
 
 Die **Hausratversicherung** ist für bewegliche Gegenstände zuständig: Möbel, Teppiche, Kleidung, Elektrogeräte und persönliche Gegenstände. Sie übernimmt normalerweise nicht die Bautrocknung selbst, sondern ersetzt beschädigte Einrichtungsgegenstände.
 
-Ein Beispiel: Nach einem Rohrbruch wird die Wohnung technisch getrocknet. Die Bautrocknung übernimmt die Gebäudeversicherung, während die beschädigte Couch oder der zerstörte Fernseher über die Hausratversicherung reguliert werden.
+Ein Beispiel: Nach einem Rohrbruch wird die Wohnung technisch getrocknet. Die Bautrocknung übernimmt die Gebäudeversicherung, während die beschädigte Couch oder der zerstörte Fernseher über die [Hausratversicherung](/hausratversicherung-wasserschaden-was-zahlt-sie/) reguliert werden.
 
 In der Mietwohnung organisiert und bezahlt in der Regel der Vermieter die Trocknung am Gebäude inklusive Trocknungsgeräten und Strom, sofern der Mieter den Schaden nicht selbst verursacht hat.
 

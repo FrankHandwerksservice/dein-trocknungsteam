@@ -66,6 +66,8 @@ pubDate: z.date(),
 dateModified: z.date().optional(),
 heroImage: z.string().optional(),
 author: z.string().optional(),
+// Themen für die automatische interne Verlinkung (siehe src/lib/interne-links.ts)
+themen: z.array(z.enum(['leckortung','bautrocknung','estrich','sanierung','versicherung','kosten','soforthilfe','fussbodenheizung','frost','schimmel'])).optional(),
 authorBio: z.string().optional(),
 sources: z.array(
 z.object({

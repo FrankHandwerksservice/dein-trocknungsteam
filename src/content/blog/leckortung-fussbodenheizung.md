@@ -3,6 +3,7 @@ title: "Leckortung Fußbodenheizung"
 metaDescription: "Undichte Fußbodenheizung? So erkennen Sie die Warnzeichen und wie moderne, zerstörungsfreie Leckortung die Schadstelle präzise findet."
 pubDate: 2026-05-27
 heroImage: "/images/leckortung/thermografie.webp"
+themen: ["leckortung", "fussbodenheizung", "estrich"]
 ---
 
 # Leckortung Fußbodenheizung: Schäden frühzeitig erkennen und gezielt beheben
@@ -21,7 +22,7 @@ Fußbodenheizungen gelten grundsätzlich als langlebig und zuverlässig. Dennoch
 - Frostschäden
 - unsachgemäße Montage
 
-Da die Rohre unter dem Estrich verlaufen, bleibt ein Schaden oft lange verborgen. Viele Eigentümer bemerken zunächst lediglich einen Druckverlust an der Heizungsanlage oder feuchte Stellen am Boden.
+Da die Rohre [unter dem Estrich](/wasserschaden-unter-dem-estrich/) verlaufen, bleibt ein Schaden oft lange verborgen. Viele Eigentümer bemerken zunächst lediglich einen Druckverlust an der Heizungsanlage oder feuchte Stellen am Boden.
 
 ## Typische Schadensbilder einer undichten Fußbodenheizung
 
@@ -64,9 +65,9 @@ Ist Wasser in den Estrich oder die Dämmschicht eingedrungen, reicht eine einfac
 
 ## Kosten und Versicherung
 
-Die Kosten einer Leckortung hängen vom Umfang des Schadens, der Zugänglichkeit der Leitungen, der Anzahl der Heizkreise und den eingesetzten Verfahren ab – pauschale Preise lassen sich deshalb nur schwer nennen. Eine frühzeitige Leckortung reduziert die Gesamtkosten meist erheblich, da größere Folgeschäden vermieden werden.
+Die [Kosten einer Leckortung](/leckortung-kosten-wer-zahlt/) hängen vom Umfang des Schadens, der Zugänglichkeit der Leitungen, der Anzahl der Heizkreise und den eingesetzten Verfahren ab – pauschale Preise lassen sich deshalb nur schwer nennen. Eine frühzeitige Leckortung reduziert die Gesamtkosten meist erheblich, da größere Folgeschäden vermieden werden.
 
-In vielen Fällen übernimmt die Gebäudeversicherung die Kosten, da Wasserschäden durch eine defekte Fußbodenheizung bei einem versicherten Leitungswasserschaden in der Regel eingeschlossen sind. Dazu zählen typischerweise Leckortung, Öffnungskosten, Reparatur der beschädigten Leitung, technische Trocknung und Wiederherstellung. Nicht übernommen werden in der Regel Schäden durch fehlende Wartung, bereits länger bekannte Mängel oder rein altersbedingten Verschleiß ohne akuten Leitungswasseraustritt. Eine vollständige und nachvollziehbare Dokumentation des Schadens ist deshalb besonders wichtig.
+In vielen Fällen übernimmt die [Gebäudeversicherung](/gebaeudeversicherung-bei-wasserschaden-wer-zahlt-was/) die Kosten, da Wasserschäden durch eine defekte Fußbodenheizung bei einem versicherten Leitungswasserschaden in der Regel eingeschlossen sind. Dazu zählen typischerweise Leckortung, Öffnungskosten, Reparatur der beschädigten Leitung, technische Trocknung und Wiederherstellung. Nicht übernommen werden in der Regel Schäden durch fehlende Wartung, bereits länger bekannte Mängel oder rein altersbedingten Verschleiß ohne akuten Leitungswasseraustritt. Eine vollständige und nachvollziehbare Dokumentation des Schadens ist deshalb besonders wichtig.
 
 ## Warum schnelles Handeln entscheidend ist
 

@@ -1,6 +1,7 @@
 ---
 import { getEntry, getCollection } from 'astro:content';
 import ServiceLayout from '../layouts/ServiceLayout.astro';
+import { artikelFuerLeistung } from '../lib/interne-links';
 
 const entry = await getEntry('services', 'wiederherstellung');
 const { Content: Body } = await entry.render();
@@ -10,10 +11,9 @@ const cities = cityEntries
   .map((c) => ({ name: c.data.name, slug: c.slug }))
   .sort((a, b) => a.name.localeCompare(b.name, 'de'));
 
-const relatedPosts = [
-  { slug: "wasserschaden-sanierung-aus-einer-hand-vom-leck-bis-zum-neuen-anstrich", title: "Wasserschadensanierung aus einer Hand", excerpt: "Leckortung, Trocknung, Malerarbeiten – wie eine Komplettsanierung Zeit, Nerven und Kosten spart." },
-  { slug: "wer-zahlt-die-sanierung-nach-einem-wasserschaden", title: "Sanierung nach Wasserschaden: Wer zahlt?", excerpt: "Estrich, Putz, Tapeten, Bodenbeläge: Wer übernimmt die Kosten der Sanierung?" },
-  { slug: "gebaeudeversicherung-bei-wasserschaden-wer-zahlt-was", title: "Gebäudeversicherung bei Wasserschaden", excerpt: "Was deckt die Gebäudeversicherung ab, was nicht? Leistungsumfang und typische Ausschlüsse." },
+const relatedPosts = await artikelFuerLeistung('sanierung', 6);
+const ortsseiten = [
+  { href: "/wasserschaden-neuss/", label: "Wasserschaden in Neuss – Soforthilfe" },
 ];
 ---
 <ServiceLayout
@@ -26,6 +26,7 @@ const relatedPosts = [
   techniques={entry.data.techniques}
   cities={cities}
   relatedPosts={relatedPosts}
+  ortsseiten={ortsseiten}
   serviceType="Wasserschadensanierung"
   citiesHeading="Sanierung nach Wasserschäden in Ihrer Region"
   citiesIntro="Wir sind rund um Neuss und Grevenbroich ebenso im Einsatz wie im gesamten Rhein-Kreis Neuss, in Düsseldorf, Köln und den umliegenden Kreisen Mettmann und Heinsberg. Direkt zu Ihrer Stadt:"
