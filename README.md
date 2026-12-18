@@ -14,7 +14,8 @@ neuen Slug).
 Neue Datei unter src/content/blog/ anlegen. Erscheint automatisch auf /blog/.
 
 ## Deploy
-Dieses Projekt ist für IONOS Deploy Now vorbereitet: GitHub-Repository anlegen,
-diesen Ordner als Inhalt pushen (oder über "Add file → Upload files" auf GitHub.com
-hochladen), danach in IONOS Deploy Now das Repository verbinden — Astro wird
-automatisch erkannt.
+Gehostet bei Hostinger. Jeder Push auf `main` geht automatisch online (Preset Astro,
+`npm run build`, Ausgabeordner `dist`). Domain und E-Mail liegen bei IONOS.
+
+Vorab eingeplante Blogartikel (`pubDate` in der Zukunft) veröffentlicht
+`.github/workflows/scheduled-rebuild.yaml` nachts automatisch.

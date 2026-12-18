@@ -19,7 +19,6 @@ on:
         default: false
 
 permissions:
-  actions: write
   contents: write
 
 concurrency:
@@ -58,13 +57,3 @@ jobs:
           else
             echo "Alles online, nichts zu tun."
           fi
-
-  # Nur solange die Seite noch bei IONOS läuft; nach dem Umzug zu Hostinger entfernen.
-  ionos:
-    name: IONOS Deploy Now starten
-    runs-on: ubuntu-latest
-    steps:
-      - name: Deploy Now Orchestration starten
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: gh workflow run "dein-trocknungsteam-orchestration.yaml" --repo "${{ github.repository }}" --ref main
