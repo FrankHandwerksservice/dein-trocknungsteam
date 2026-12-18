@@ -3,9 +3,9 @@
 # weiteres Zutun automatisch online. Drei Termine pro Nacht, weil GitHub geplante
 # Läufe teils stark verzögert.
 #
-# Hostinger baut bei jedem Push auf main. Ist ein Artikel fällig und gab es seit
-# seinem Datum noch keinen Commit, wird ein leerer Commit gepusht. Ein verpasster
-# Lauf wird so beim nächsten Mal nachgeholt.
+# Hostinger baut bei jedem Push auf main. Ist der jüngste fällige Artikel noch nicht
+# online (HTTP 404), wird ein leerer Commit gepusht. Schlägt ein Build bei Hostinger
+# fehl, versucht es der nächste Lauf erneut.
 name: "Täglicher Rebuild (Blog-Termine)"
 
 on:
@@ -33,21 +33,30 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: main
-      - name: Fälligen Artikel suchen und Build auslösen
+      - name: Prüfen, ob fällige Artikel online sind, sonst Build auslösen
         env:
           ERZWINGEN: ${{ inputs.erzwingen }}
+          SEITE: https://dein-trocknungsteam.de
         run: |
           heute=$(date -u +%F)
           faellig=$(grep -hE '^pubDate:' src/content/blog/*.md | grep -oE '[0-9]{4}-[0-9]{2}-[0-9]{2}' | sort -u | awk -v h="$heute" '$0 <= h' | tail -1)
-          letzter=$(git log -1 --format=%ct)
-          echo "Heute: $heute, jüngster fälliger Artikel: ${faellig:-keiner}, letzter Commit: $(git log -1 --format=%cI)"
-          if [ "$ERZWINGEN" = "true" ] || { [ -n "$faellig" ] && [ "$letzter" -lt "$(date -u -d "$faellig" +%s)" ]; }; then
+          echo "Heute: $heute, jüngster fälliger Termin: ${faellig:-keiner}"
+          fehlt=""
+          if [ -n "$faellig" ]; then
+            for f in $(grep -lE "^pubDate:.*$faellig" src/content/blog/*.md); do
+              slug=$(basename "$f" .md)
+              code=$(curl -sS -o /dev/null -w '%{http_code}' --max-time 30 "$SEITE/$slug/?pruefung=$(date +%s)" || true)
+              echo "$slug: HTTP $code"
+              [ "$code" = "404" ] && fehlt="$fehlt $slug"
+            done
+          fi
+          if [ "$ERZWINGEN" = "true" ] || [ -n "$fehlt" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git commit --allow-empty -m "Blog-Termin $heute: Seite neu bauen"
             git push origin main
           else
-            echo "Nichts zu tun."
+            echo "Alles online, nichts zu tun."
           fi
 
   # Nur solange die Seite noch bei IONOS läuft; nach dem Umzug zu Hostinger entfernen.
