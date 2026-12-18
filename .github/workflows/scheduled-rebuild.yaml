@@ -1,10 +1,12 @@
-# Baut die Seite jeden Montag neu, damit Blogartikel mit Datum "heute" automatisch erscheinen.
-# Löst den vorhandenen Deploy-Now-Workflow aus (Orchestration), ohne ihn zu verändern.
-name: "Wöchentlicher Rebuild (Blog-Termine)"
+# Baut die Seite täglich mehrmals neu. Blogartikel mit Veröffentlichungsdatum in der
+# Zukunft liegen schon auf main, werden aber erst ab ihrem Datum gebaut – so gehen sie
+# ohne weiteres Zutun automatisch online. Drei Termine pro Nacht, weil GitHub geplante
+# Läufe teils stark verzögert. Löst den vorhandenen Deploy-Now-Workflow aus.
+name: "Täglicher Rebuild (Blog-Termine)"
 
 on:
   schedule:
-    - cron: "15 3 * * 1"   # Montag 03:15 UTC = 05:15/04:15 Uhr deutscher Zeit
+    - cron: "17 0,3,6 * * *"   # 00:17, 03:17, 06:17 UTC = 01:17, 04:17, 07:17 Uhr (Winterzeit)
   workflow_dispatch:
 
 permissions:
