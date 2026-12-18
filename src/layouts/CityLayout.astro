@@ -4,6 +4,8 @@ import CallButton from '../components/CallButton.astro';
 import ServicesGrid from '../components/ServicesGrid.astro';
 import DistrictGrid from '../components/DistrictGrid.astro';
 import FaqAccordion from '../components/FaqAccordion.astro';
+import CityLinkGrid from '../components/CityLinkGrid.astro';
+import { getCollection } from 'astro:content';
 
 const {
   name,
@@ -24,6 +26,25 @@ const {
 
 const pageUrl = new URL(Astro.url.pathname, Astro.site).toString();
 const homeUrl = new URL('/', Astro.site).toString();
+
+// Interne Links: die 5 nächstgelegenen Einsatzgebiete (Luftlinie aus den hinterlegten Koordinaten)
+const ownSlug = Astro.url.pathname.replace(/\//g, '');
+const nearbyCities = (await getCollection('cities'))
+  .filter((c) => c.slug !== ownSlug && c.data.geoLat !== undefined && c.data.geoLng !== undefined)
+  .map((c) => ({
+    slug: c.slug,
+    name: c.data.name,
+    dist: Math.hypot(c.data.geoLat! - geoLat, (c.data.geoLng! - geoLng) * Math.cos((geoLat * Math.PI) / 180)),
+  }))
+  .sort((a, b) => a.dist - b.dist)
+  .slice(0, 5);
+
+const guideLinks = [
+  ...(ownSlug === 'dusseldorf' ? [{ href: '/leckortung/duesseldorf/', label: 'Leckortung in Düsseldorf' }] : []),
+  { href: '/wasserschaden-was-tun-erste-schritte/', label: 'Wasserschaden: die ersten Schritte' },
+  { href: '/leckortung-kosten-wer-zahlt/', label: 'Leckortung: Kosten und wer zahlt' },
+  { href: '/bautrocknung-kosten-was-kostet-die-technische-trocknung/', label: 'Bautrocknung: Was kostet die technische Trocknung?' },
+];
 
 const breadcrumbJsonLd = JSON.stringify({
   "@context": "https://schema.org",
@@ -110,6 +131,21 @@ const breadcrumbJsonLd = JSON.stringify({
   </div>
 </section>
 
+<section class="section section-alt">
+  <div class="container">
+    <h2>Weiterführend</h2>
+    <ul class="guide-links">
+      {guideLinks.map((l) => <li><a href={l.href}>{l.label}</a></li>)}
+    </ul>
+    {nearbyCities.length > 0 && (
+      <>
+        <h3>Weitere Einsatzgebiete in der Nähe</h3>
+        <CityLinkGrid cities={nearbyCities} />
+      </>
+    )}
+  </div>
+</section>
+
 <style>
   .breadcrumb {
     padding: .85rem 0;
@@ -156,6 +192,9 @@ const breadcrumbJsonLd = JSON.stringify({
   .content-grid.reverse {
     grid-template-columns: 1fr 1.1fr;
   }
+  .guide-links { list-style: none; padding: 0; margin: 0 0 2rem; display: flex; flex-direction: column; gap: .5rem; }
+  .guide-links a { color: var(--color-accent-dark); font-weight: 600; text-decoration: none; }
+  .guide-links a:hover { text-decoration: underline; }
   .content-photo {
     position: relative;
     border-radius: var(--radius);

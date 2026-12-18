@@ -31,6 +31,17 @@ const serviceMap: Record<string, { href: string; label: string }> = {
 "estrichdaemmschichttrocknung-ablauf-dauer-kosten": { href: "/bautrocknung/", label: "Bautrocknung" },
 };
 const related = serviceMap[post.slug];
+
+// Bis zu 3 weitere veröffentlichte Artikel: zuerst gleiches Leistungsthema, dann reihum die übrigen,
+// damit jeder Artikel auch von anderen Artikeln aus verlinkt ist
+const allPosts = (await getCollection('blog', ({ data }) => data.pubDate.valueOf() <= Date.now()))
+  .sort((a, b) => a.slug.localeCompare(b.slug));
+const ownIndex = allPosts.findIndex((p) => p.slug === post.slug);
+const rotated = [...allPosts.slice(ownIndex + 1), ...allPosts.slice(0, ownIndex)];
+const isSameTopic = (slug: string) => !!related && serviceMap[slug]?.href === related.href;
+const morePosts = [...rotated.filter((p) => isSameTopic(p.slug)), ...rotated.filter((p) => !isSameTopic(p.slug))]
+  .slice(0, 3)
+  .map((p) => ({ slug: p.slug, title: p.data.title }));
 ---
 <BlogLayout
   title={post.data.title}
@@ -44,6 +55,7 @@ const related = serviceMap[post.slug];
   author={post.data.author}
   authorBio={post.data.authorBio}
   sources={post.data.sources}
+  morePosts={morePosts}
 >
 <Content />
 </BlogLayout>

@@ -16,6 +16,7 @@ const {
   relatedLinks,
   geoLat,
   geoLng,
+  ogImage,
 } = Astro.props;
 
 const pageUrl = new URL(Astro.url.pathname, Astro.site).toString();
@@ -58,7 +59,7 @@ if (faq && faq.length > 0) {
 
 const combinedJsonLd = JSON.stringify(jsonLdBlocks);
 ---
-<BaseLayout title={title} description={metaDescription} geoLat={geoLat} geoLng={geoLng} geoPlacename={cityName} jsonLd={combinedJsonLd}>
+<BaseLayout title={title} description={metaDescription} geoLat={geoLat} geoLng={geoLng} geoPlacename={cityName} jsonLd={combinedJsonLd} ogImage={ogImage}>
   <nav class="breadcrumb" aria-label="Breadcrumb">
     <div class="container">
       <a href="/">Startseite</a> <span class="sep" aria-hidden="true">›</span> <span aria-current="page">{breadcrumbLabel}</span>

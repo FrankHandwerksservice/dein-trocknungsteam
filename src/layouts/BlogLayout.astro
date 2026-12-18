@@ -1,12 +1,13 @@
 ---
 import BaseLayout from './BaseLayout.astro';
 import CallButton from '../components/CallButton.astro';
+import Breadcrumb from '../components/Breadcrumb.astro';
 import sharp from 'sharp';
 import path from 'node:path';
 
 const {
   title, metaDescription, pubDate, dateModified, heroImage, slug,
-  serviceHref, serviceLabel, author = "Philipp Frank", authorBio, sources,
+  serviceHref, serviceLabel, author = "Philipp Frank", authorBio, sources, morePosts = [],
 } = Astro.props;
 // Feste Bildmaße gegen Layout-Springen (CLS); werden beim Bauen aus der Bilddatei gelesen
 let heroWidth, heroHeight;
@@ -52,7 +53,8 @@ const jsonLdBlocks = [
 ];
 const combinedJsonLd = JSON.stringify(jsonLdBlocks);
 ---
-<BaseLayout title={`${title} | Dein Trocknungsteam`} description={metaDescription} jsonLd={combinedJsonLd} ogImage={heroImage}>
+<BaseLayout title={`${title} | Dein Trocknungsteam`} description={metaDescription} jsonLd={combinedJsonLd} ogImage={heroImage} ogType="article">
+<Breadcrumb items={[{ href: '/blog/', label: 'Ratgeber' }]} current={title} />
 <article class="section">
 <div class="container prose">
 {heroImage && <img src={heroImage} alt={title} title={title} class="post-hero-image" width={heroWidth} height={heroHeight} fetchpriority="high" decoding="async" />}
@@ -72,6 +74,16 @@ const combinedJsonLd = JSON.stringify(jsonLdBlocks);
   <p class="post-related-link">
     Mehr zum Thema: <a href={serviceHref}>{serviceLabel}</a> · Wir sind in <a href="/">Neuss und im ganzen Rhein-Kreis Neuss</a> für Sie im Einsatz.
   </p>
+)}
+{morePosts.length > 0 && (
+  <div class="post-more">
+    <h2>Weitere Ratgeber-Artikel</h2>
+    <ul>
+      {morePosts.map((p: { slug: string; title: string }) => (
+        <li><a href={`/${p.slug}/`}>{p.title}</a></li>
+      ))}
+    </ul>
+  </div>
 )}
 <div class="post-author-box">
   <p class="post-author-name">{author}</p>
@@ -123,6 +135,9 @@ font-size: .95rem;
 .post-sources h2 { font-size: 1.05rem; margin-bottom: .75rem; }
 .post-sources ul { margin: 0; padding-left: 1.2rem; font-size: .9rem; color: var(--color-ink-soft); }
 .post-sources a { color: var(--color-accent-dark); }
+.post-more { margin-top: 2rem; }
+.post-more h2 { font-size: 1.3rem; margin-bottom: .75rem; }
+.post-more a { color: var(--color-accent-dark); font-weight: 600; }
 .post-author-box {
   margin-top: 2rem;
   padding: 1.25rem 1.5rem;

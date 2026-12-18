@@ -2,6 +2,8 @@
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import '../styles/global.css';
+import sharp from 'sharp';
+import path from 'node:path';
 
 interface Props {
   title: string;
@@ -11,8 +13,23 @@ interface Props {
   geoPlacename?: string;
   jsonLd?: string;
   ogImage?: string;
+  ogImageAlt?: string;
+  ogType?: string;
+  noindex?: boolean;
 }
-const { title, description, geoLat, geoLng, geoPlacename, jsonLd, ogImage } = Astro.props;
+const { title, description, geoLat, geoLng, geoPlacename, jsonLd, ogImage, ogImageAlt, ogType = 'website', noindex = false } = Astro.props;
+
+// Vorschaubild beim Teilen (WhatsApp, Facebook, X …): Seitenbild, sonst eigenes Standardbild
+const shareImage = ogImage || '/images/og/standard.jpg';
+const shareImageAlt = ogImageAlt || (ogImage ? title : 'Bautrocknung im Keller nach einem Wasserschaden');
+const shareImageUrl = new URL(shareImage, Astro.site).toString();
+let shareWidth: number | undefined, shareHeight: number | undefined;
+if (shareImage.startsWith('/')) {
+  try {
+    const meta = await sharp(path.join(process.cwd(), 'public', shareImage)).metadata();
+    shareWidth = meta.width; shareHeight = meta.height;
+  } catch {}
+}
 ---
 <!doctype html>
 <html lang="de">
@@ -23,12 +40,23 @@ const { title, description, geoLat, geoLng, geoPlacename, jsonLd, ogImage } = As
     <meta name="description" content={description} />
     <link rel="icon" type="image/x-icon" href="/favicon.ico" />
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
-    <link rel="canonical" href={new URL(Astro.url.pathname, Astro.site)} />
+    {noindex
+      ? <meta name="robots" content="noindex" />
+      : <link rel="canonical" href={new URL(Astro.url.pathname, Astro.site)} />}
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
-    <meta property="og:type" content="website" />
+    <meta property="og:type" content={ogType} />
     <meta property="og:url" content={new URL(Astro.url.pathname, Astro.site).toString()} />
-    <meta property="og:image" content={new URL(ogImage || '/images/site/logo.webp', Astro.site).toString()} />
+    <meta property="og:site_name" content="Dein Trocknungsteam" />
+    <meta property="og:image" content={shareImageUrl} />
+    {shareWidth && <meta property="og:image:width" content={String(shareWidth)} />}
+    {shareHeight && <meta property="og:image:height" content={String(shareHeight)} />}
+    <meta property="og:image:alt" content={shareImageAlt} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={shareImageUrl} />
+    <meta name="twitter:image:alt" content={shareImageAlt} />
     <meta property="og:locale" content="de_DE" />
     {geoLat !== undefined && geoLng !== undefined && (
       <>

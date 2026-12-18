@@ -4,8 +4,9 @@ import ServicesGrid from '../components/ServicesGrid.astro';
 import CallButton from '../components/CallButton.astro';
 import CityLinkGrid from '../components/CityLinkGrid.astro';
 import FaqAccordion from '../components/FaqAccordion.astro';
+import Breadcrumb from '../components/Breadcrumb.astro';
 
-const { title, heroSubtitle, metaDescription, heroImage, techniquesHeading, techniquesImage, techniques, cities, citiesHeading, citiesIntro, faq, serviceType, relatedPosts } = Astro.props;
+const { title, heroSubtitle, metaDescription, heroImage, techniquesHeading, techniquesImage, techniques, cities, citiesHeading, citiesIntro, faq, serviceType, relatedPosts, localPages, ogImage } = Astro.props;
 
 const pageUrl = new URL(Astro.url.pathname, Astro.site).toString();
 const homeUrl = new URL('/', Astro.site).toString();
@@ -58,7 +59,9 @@ if (faq && faq.length > 0) {
 
 const combinedJsonLd = JSON.stringify(jsonLdBlocks);
 ---
-<BaseLayout title={`${title} | Dein Trocknungsteam`} description={metaDescription} jsonLd={combinedJsonLd}>
+<BaseLayout title={`${title} | Dein Trocknungsteam`} description={metaDescription} jsonLd={combinedJsonLd} ogImage={ogImage}>
+  <Breadcrumb current={title} />
+
   <section class="hero">
     <div class="container">
       <h1>{title}</h1>
@@ -126,6 +129,13 @@ const combinedJsonLd = JSON.stringify(jsonLdBlocks);
       <div class="container">
         <h2>{citiesHeading || `${title} in Ihrer Region`}</h2>
         <p class="cities-intro">{citiesIntro}</p>
+        {localPages && localPages.length > 0 && (
+          <ul class="local-pages">
+            {localPages.map((l: { href: string; label: string }) => (
+              <li><a href={l.href}>{l.label}</a></li>
+            ))}
+          </ul>
+        )}
         <CityLinkGrid cities={cities} />
       </div>
     </section>
@@ -184,6 +194,15 @@ const combinedJsonLd = JSON.stringify(jsonLdBlocks);
       color: var(--color-ink-soft);
       max-width: 75ch;
     }
+    .local-pages {
+      list-style: none;
+      padding: 0;
+      margin: 1.25rem 0 0;
+      display: flex;
+      flex-wrap: wrap;
+      gap: .5rem 1.5rem;
+    }
+    .local-pages a { color: var(--color-accent-dark); font-weight: 600; }
     .related-post-card {
       text-decoration: none;
       color: inherit;

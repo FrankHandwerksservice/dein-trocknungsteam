@@ -1,6 +1,8 @@
 ---
 import { getCollection } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumb from '../../components/Breadcrumb.astro';
+import CallButton from '../../components/CallButton.astro';
 
 const posts = (await getCollection('blog', ({ data }) => data.pubDate.valueOf() <= Date.now())).sort(
 (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf()
@@ -34,6 +36,7 @@ title="Ratgeber Trocknung & Wasserschaden | Dein Trocknungsteam"
 description="Erfahren Sie alles über professionelle Trocknung, Leckortung und Sanierung. Experten-Tipps für Hausbesitzer und Bauherren in unserem Blog."
 jsonLd={combinedJsonLd}
 >
+<Breadcrumb current="Ratgeber" />
 <section class="section">
 <div class="container">
 <h1>Ratgeber & News rund um die Trocknung und Sanierung</h1>
@@ -44,6 +47,7 @@ jsonLd={combinedJsonLd}
   Erfahrung im Rhein-Kreis Neuss – verständlich erklärt und ohne Fachjargon, damit Sie im Ernstfall schnell
   die richtigen Entscheidungen treffen können.
 </p>
+<CallButton />
 <div class="grid-3 post-grid">
 {posts.map((post) => (
 <a href={`/${post.slug}/`} class="card post-card">

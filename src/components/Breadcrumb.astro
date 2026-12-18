@@ -1,0 +1,28 @@
+---
+// Sichtbarer Navigationspfad. items = Zwischenstationen mit Link, current = aktuelle Seite.
+interface Props {
+  items?: { href: string; label: string }[];
+  current: string;
+}
+const { items = [], current } = Astro.props;
+---
+<nav class="breadcrumb" aria-label="Breadcrumb">
+  <div class="container">
+    <a href="/">Startseite</a> <span class="sep" aria-hidden="true">›</span>
+    {items.map((i) => (<><a href={i.href}>{i.label}</a> <span class="sep" aria-hidden="true">›</span> </>))}
+    <span aria-current="page">{current}</span>
+  </div>
+</nav>
+
+<style>
+  .breadcrumb {
+    padding: .85rem 0;
+    font-size: .85rem;
+    color: var(--color-ink-soft);
+    border-bottom: 1px solid var(--color-border);
+  }
+  .breadcrumb a { color: var(--color-ink-soft); text-decoration: none; }
+  .breadcrumb a:hover { color: var(--color-accent-dark); }
+  .breadcrumb .sep { margin: 0 .4rem; }
+  .breadcrumb [aria-current="page"] { color: var(--color-ink); font-weight: 600; }
+</style>
