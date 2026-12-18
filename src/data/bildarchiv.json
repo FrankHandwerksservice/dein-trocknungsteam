@@ -15,7 +15,9 @@
       "breite": 1600,
       "hoehe": 1068,
       "herkunft": "eigenes Bild",
-      "verwendet_in": []
+      "verwendet_in": [
+        "wasserleitung-eingefroren-was-tun"
+      ]
     },
     {
       "datei": "/images/archiv/trocknung-gewerbe-flur-schlaeuche.webp",
@@ -363,7 +365,9 @@
       "breite": 1408,
       "hoehe": 1008,
       "herkunft": "Lizenzbild (nicht eigenes Team – im Text nicht als eigene Mitarbeiter bezeichnen)",
-      "verwendet_in": []
+      "verwendet_in": [
+        "wasserleitung-eingefroren-was-tun"
+      ]
     }
   ]
 }
