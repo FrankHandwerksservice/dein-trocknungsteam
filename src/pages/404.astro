@@ -1,0 +1,52 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import CallButton from '../components/CallButton.astro';
+import ServicesGrid from '../components/ServicesGrid.astro';
+---
+<BaseLayout
+  title="Seite nicht gefunden | Dein Trocknungsteam"
+  description="Diese Seite gibt es nicht (mehr). Zur Startseite, zu unseren Leistungen oder direkt zum Kontakt."
+  noindex
+>
+  <section class="hero">
+    <div class="container">
+      <p class="eyebrow">Fehler 404</p>
+      <h1>Diese Seite gibt es nicht (mehr)</h1>
+      <p class="hero-subtitle">Vielleicht wurde sie verschoben oder die Adresse enthält einen Tippfehler. Sie haben einen Wasserschaden? Rufen Sie uns einfach direkt an.</p>
+      <CallButton />
+      <p class="error-links">
+        <a href="/">Zur Startseite</a>
+        <a href="/ueber-uns/#standort">Kontakt &amp; Standort</a>
+        <a href="/einsatzgebiete/">Einsatzgebiete</a>
+        <a href="/blog/">Ratgeber</a>
+      </p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2>Unsere Leistungen</h2>
+      <ServicesGrid />
+    </div>
+  </section>
+
+  <style>
+    .hero {
+      padding: 4rem 0 3rem;
+      background: linear-gradient(180deg, var(--color-surface), var(--color-bg));
+      border-bottom: 1px solid var(--color-border);
+    }
+    .hero-subtitle {
+      color: var(--color-ink-soft);
+      font-size: 1.15rem;
+      margin-bottom: 1.75rem;
+    }
+    .error-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .75rem 1.5rem;
+      margin: 1.75rem 0 0;
+    }
+    .error-links a { color: var(--color-accent-dark); font-weight: 600; }
+  </style>
+</BaseLayout>

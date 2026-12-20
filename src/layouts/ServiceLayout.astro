@@ -4,8 +4,9 @@ import ServicesGrid from '../components/ServicesGrid.astro';
 import CallButton from '../components/CallButton.astro';
 import CityLinkGrid from '../components/CityLinkGrid.astro';
 import FaqAccordion from '../components/FaqAccordion.astro';
+import Breadcrumb from '../components/Breadcrumb.astro';
 
-const { title, heroSubtitle, metaDescription, heroImage, techniquesHeading, techniquesImage, techniques, cities, citiesHeading, citiesIntro, faq, serviceType, relatedPosts, ortsseiten = [] } = Astro.props;
+const { title, heroSubtitle, metaDescription, heroImage, techniquesHeading, techniquesImage, techniques, cities, citiesHeading, citiesIntro, faq, serviceType, relatedPosts, ortsseiten = [], ogImage } = Astro.props;
 
 const pageUrl = new URL(Astro.url.pathname, Astro.site).toString();
 const homeUrl = new URL('/', Astro.site).toString();
@@ -58,7 +59,9 @@ if (faq && faq.length > 0) {
 
 const combinedJsonLd = JSON.stringify(jsonLdBlocks);
 ---
-<BaseLayout title={`${title} | Dein Trocknungsteam`} description={metaDescription} jsonLd={combinedJsonLd}>
+<BaseLayout title={`${title} | Dein Trocknungsteam`} description={metaDescription} jsonLd={combinedJsonLd} ogImage={ogImage}>
+  <Breadcrumb current={title} />
+
   <section class="hero">
     <div class="container">
       <h1>{title}</h1>

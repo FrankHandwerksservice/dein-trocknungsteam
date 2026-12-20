@@ -2,6 +2,9 @@
 
 RewriteEngine On
 
+# Eigene Fehlerseite im Design der Website (src/pages/404.astro)
+ErrorDocument 404 /404.html
+
 # Nur eine Adresse für Google: www und http immer auf https://dein-trocknungsteam.de (gegen doppelte Inhalte)
 RewriteCond %{HTTP_HOST} ^www\.dein-trocknungsteam\.de$ [NC]
 RewriteRule ^(.*)$ https://dein-trocknungsteam.de/$1 [R=301,L]

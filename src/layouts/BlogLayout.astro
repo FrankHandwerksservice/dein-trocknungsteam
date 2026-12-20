@@ -1,6 +1,7 @@
 ---
 import BaseLayout from './BaseLayout.astro';
 import CallButton from '../components/CallButton.astro';
+import Breadcrumb from '../components/Breadcrumb.astro';
 import sharp from 'sharp';
 import path from 'node:path';
 
@@ -52,7 +53,8 @@ const jsonLdBlocks = [
 ];
 const combinedJsonLd = JSON.stringify(jsonLdBlocks);
 ---
-<BaseLayout title={`${title} | Dein Trocknungsteam`} description={metaDescription} jsonLd={combinedJsonLd} ogImage={heroImage}>
+<BaseLayout title={`${title} | Dein Trocknungsteam`} description={metaDescription} jsonLd={combinedJsonLd} ogImage={heroImage} ogType="article">
+<Breadcrumb items={[{ href: '/blog/', label: 'Ratgeber' }]} current={title} />
 <article class="section">
 <div class="container prose">
 {heroImage && <img src={heroImage} alt={title} title={title} class="post-hero-image" width={heroWidth} height={heroHeight} fetchpriority="high" decoding="async" />}

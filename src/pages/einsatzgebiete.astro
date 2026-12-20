@@ -1,6 +1,8 @@
 ---
 import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumb from '../components/Breadcrumb.astro';
+import CallButton from '../components/CallButton.astro';
 
 const cityEntries = await getCollection('cities');
 const cities = cityEntries
@@ -30,6 +32,7 @@ const jsonLd = JSON.stringify({
   description="Leckortung, Bautrocknung und Sanierung – das sind unsere Einsatzgebiete rund um Neuss und den Rhein-Kreis. Finden Sie Ihre Stadt auf der Karte."
   jsonLd={jsonLd}
 >
+  <Breadcrumb current="Einsatzgebiete" />
   <section class="section">
     <div class="container">
       <p class="eyebrow">Regional vor Ort</p>
@@ -49,12 +52,19 @@ const jsonLd = JSON.stringify({
         Sie finden Ihre Stadt nicht in der Liste? Sprechen Sie uns trotzdem an – je nach Lage und Auftragslage
         übernehmen wir auch Einsätze außerhalb der hier genannten Kernregion.
       </p>
+      <CallButton />
     </div>
   </section>
 
   <section class="section section-alt">
     <div class="container">
-      <div id="einsatzgebiete-map"></div>
+      <div id="einsatzgebiete-map">
+        <div class="map-consent">
+          <p>Beim Laden der Karte werden Daten (z.&nbsp;B. Ihre IP-Adresse) an OpenStreetMap und unpkg.com übertragen.</p>
+          <button type="button" class="btn btn-call" id="map-load">Karte laden</button>
+          <p class="map-status" id="map-status" role="status"></p>
+        </div>
+      </div>
       <p class="map-hint">Klicken Sie auf ein Symbol, um direkt zur Seite der jeweiligen Stadt zu gelangen.</p>
     </div>
   </section>
@@ -77,14 +87,26 @@ const jsonLd = JSON.stringify({
     </div>
   </section>
 
-  <link rel="preload" as="style" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
-  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" media="print" onload="this.media='all'; this.onload=null;" />
-  <noscript><link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" /></noscript>
-  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" defer is:inline></script>
   <script define:vars={{ mapCities }} is:inline>
-    document.addEventListener('DOMContentLoaded', () => {
+    // Karte erst nach Klick laden: vorher keine Verbindung zu OpenStreetMap oder unpkg.com
+    const loadLeaflet = () => new Promise((resolve, reject) => {
+      const css = document.createElement('link');
+      css.rel = 'stylesheet';
+      css.href = 'https://unpkg.com/leaflet@1.9.4/dist/leaflet.css';
+      const js = document.createElement('script');
+      js.src = 'https://unpkg.com/leaflet@1.9.4/dist/leaflet.js';
+      let open = 2;
+      const done = () => { open -= 1; if (open === 0) resolve(); };
+      css.onload = done;
+      js.onload = done;
+      css.onerror = js.onerror = reject;
+      document.head.append(css, js);
+    });
+
+    const showMap = () => {
       const el = document.getElementById('einsatzgebiete-map');
       if (!el || !window.L || !mapCities.length) return;
+      el.replaceChildren();
 
       const map = L.map(el, { scrollWheelZoom: false });
 
@@ -120,6 +142,17 @@ const jsonLd = JSON.stringify({
       } else {
         map.setView([51.05, 6.6], 9);
       }
+    };
+
+    const loadButton = document.getElementById('map-load');
+    loadButton?.addEventListener('click', () => {
+      loadButton.disabled = true;
+      const status = document.getElementById('map-status');
+      if (status) status.textContent = 'Karte wird geladen …';
+      loadLeaflet().then(showMap).catch(() => {
+        loadButton.disabled = false;
+        if (status) status.textContent = 'Die Karte konnte nicht geladen werden. Alle Städte finden Sie in der Liste darunter.';
+      });
     });
   </script>
 
@@ -131,6 +164,19 @@ const jsonLd = JSON.stringify({
       border: 1px solid var(--color-border);
       overflow: hidden;
     }
+    .map-consent {
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: .5rem;
+      padding: 1.5rem;
+      text-align: center;
+      background: var(--color-bg);
+    }
+    .map-consent p { margin: 0 0 .5rem; color: var(--color-ink-soft); }
+    .map-consent .map-status { min-height: 1.6em; font-size: .9rem; }
     .map-hint {
       margin-top: .9rem;
       font-size: .88rem;

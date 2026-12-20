@@ -2,6 +2,7 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import CallButton from '../components/CallButton.astro';
 import TrustBadges from '../components/TrustBadges.astro';
+import Breadcrumb from '../components/Breadcrumb.astro';
 
 const stats = [
   { value: "10", label: "Jahre Erfahrung" },
@@ -21,6 +22,8 @@ const werte = [
   title="Über uns | Dein Trocknungsteam"
   description="Dein Trocknungsteam ist die Marke der Frank Handwerksservice GmbH für Leckortung und Bautrocknung. Erfahren Sie mehr über unser Team, unsere Arbeitsweise und Philipp Frank."
 >
+  <Breadcrumb current="Über uns" />
+
   <section class="hero">
     <div class="container">
       <div class="hero-inner">
@@ -100,6 +103,22 @@ const werte = [
         <h2>Unser Standort in Neuss</h2>
         <p>Von unserem Standort Am Alten Bach 93b in 41470 Neuss aus sind wir täglich im gesamten Rhein-Kreis Neuss, in Grevenbroich, Düsseldorf und der weiteren Umgebung unterwegs. Unsere Fahrzeuge sind vollständig mit Leckortungs- und Trocknungstechnik ausgestattet, damit wir bei einem Notfall ohne Umwege direkt loslegen können.</p>
         <CallButton label="Jetzt Kontakt aufnehmen" />
+      </div>
+      <div class="card standort-card">
+        <h3>Adresse &amp; Kontakt</h3>
+        <address>
+          Frank Handwerksservice GmbH<br />
+          Am Alten Bach 93b<br />
+          41470 Neuss
+        </address>
+        <p>
+          Telefon: <a href="tel:+4915785119191">01578 511 91 91</a><br />
+          E-Mail: <a href="mailto:info@frank-handwerksservice.de">info@frank-handwerksservice.de</a>
+        </p>
+        <p>
+          <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Am+Alten+Bach+93b%2C+41470+Neuss" target="_blank" rel="noopener noreferrer">Anfahrt planen (öffnet Google Maps)</a><br />
+          <a href="/einsatzgebiete/">Alle Einsatzgebiete ansehen</a>
+        </p>
       </div>
     </div>
   </section>
@@ -181,6 +200,18 @@ const werte = [
   margin: 0;
 }
 .stat-label { color: var(--color-ink-soft); font-family: var(--font-body); margin: .3rem 0 0; font-size: .9rem; }
-.standort-grid { max-width: 62ch; }
+.standort-grid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 3rem;
+  align-items: start;
+}
+.standort-card h3 { margin: 0 0 .75rem; }
+.standort-card address { font-style: normal; }
+.standort-card p { margin: 1rem 0 0; }
+.standort-card a { color: var(--color-accent-dark); font-weight: 600; overflow-wrap: anywhere; }
+@media (max-width: 800px) {
+  .standort-grid { grid-template-columns: 1fr; gap: 2rem; }
+}
 </style>
 </BaseLayout>
