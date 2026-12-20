@@ -44,7 +44,7 @@ const jsonLdBlocks = [
     "description": metaDescription,
     "datePublished": isoDate,
     "dateModified": isoModified,
-    "author": { "@type": "Person", "name": author },
+    "author": { "@type": "Person", "name": author, ...(author === "Philipp Frank" ? { "url": `${homeUrl}ueber-uns/` } : {}) },
     "publisher": { "@id": `${homeUrl}#business` },
     ...(heroImage ? { "image": new URL(heroImage, Astro.site).toString() } : {}),
     "inLanguage": "de-DE",

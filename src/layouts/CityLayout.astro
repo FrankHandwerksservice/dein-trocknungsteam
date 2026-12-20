@@ -30,14 +30,42 @@ const ortsleistungen: Record<string, { href: string; label: string }[]> = {
 const eigeneLeistungen = ortsleistungen[Astro.url.pathname] ?? [];
 const homeUrl = new URL('/', Astro.site).toString();
 
-const breadcrumbJsonLd = JSON.stringify({
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Startseite", "item": homeUrl },
-    { "@type": "ListItem", "position": 2, "name": name, "item": pageUrl },
-  ],
-});
+// Kreis-Seiten (übergeordnete Gebiete) sind AdministrativeArea, keine City
+const isAdministrativeArea = Astro.url.pathname.startsWith('/kreis-');
+const jsonLdBlocks: any[] = [
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Startseite", "item": homeUrl },
+      { "@type": "ListItem", "position": 2, "name": name, "item": pageUrl },
+    ],
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "@id": `${pageUrl}#service`,
+    "name": `Bautrocknung & Leckortung in ${name}`,
+    "serviceType": ["Bautrocknung", "Leckortung", "Wasserschadensanierung"],
+    "url": pageUrl,
+    "description": metaDescription,
+    "areaServed": { "@type": isAdministrativeArea ? "AdministrativeArea" : "City", "name": name },
+    "provider": { "@id": `${homeUrl}#business` },
+  },
+];
+// FAQPage nur, weil die Fragen unten sichtbar auf der Seite stehen
+if (faq && faq.length > 0) {
+  jsonLdBlocks.push({
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": faq.map((item: { q: string; a: string }) => ({
+      "@type": "Question",
+      "name": item.q,
+      "acceptedAnswer": { "@type": "Answer", "text": item.a },
+    })),
+  });
+}
+const breadcrumbJsonLd = JSON.stringify(jsonLdBlocks);
 ---
 <BaseLayout title={metaTitle} description={metaDescription} geoLat={geoLat} geoLng={geoLng} geoPlacename={name} jsonLd={breadcrumbJsonLd}>
 <nav class="breadcrumb" aria-label="Breadcrumb">
