@@ -65,7 +65,9 @@
       "breite": 1536,
       "hoehe": 1024,
       "herkunft": "eigenes Bild",
-      "verwendet_in": []
+      "verwendet_in": [
+        "wasserschaden-mietwohnung-wer-haftet-wer-zahlt"
+      ]
     },
     {
       "datei": "/images/archiv/daemmschichttrocknung-fliesenboden.webp",
@@ -318,7 +320,9 @@
       "breite": 1600,
       "hoehe": 1064,
       "herkunft": "Lizenzbild (nicht eigenes Team – im Text nicht als eigene Mitarbeiter bezeichnen)",
-      "verwendet_in": []
+      "verwendet_in": [
+        "wasserschaden-mietwohnung-wer-haftet-wer-zahlt"
+      ]
     },
     {
       "datei": "/images/archiv/leckortung-waermebildkamera-dusche.webp",
