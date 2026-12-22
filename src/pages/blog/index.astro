@@ -1,4 +1,5 @@
 ---
+import { vorschaubild } from '../../lib/bilder';
 import { getCollection } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Breadcrumb from '../../components/Breadcrumb.astro';
@@ -51,7 +52,7 @@ jsonLd={combinedJsonLd}
 <div class="grid-3 post-grid">
 {posts.map((post) => (
 <a href={`/${post.slug}/`} class="card post-card">
-{post.data.heroImage && <img src={post.data.heroImage} alt={post.data.title} title={post.data.title} class="post-thumb" loading="lazy" />}
+{post.data.heroImage && <img src={vorschaubild(post.data.heroImage)} alt={post.data.title} title={post.data.title} class="post-thumb" loading="lazy" />}
 <h3>{post.data.title}</h3>
 <p>{post.data.metaDescription}</p>
 </a>

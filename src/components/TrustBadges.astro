@@ -1,4 +1,6 @@
 ---
+import { bildmasse } from '../lib/bilder';
+
 const badges = [
   { src: "/images/partner/rv-versicherung.webp", alt: "R+V Versicherung" },
   { src: "/images/partner/rheinland-versicherung.webp", alt: "RheinLand Versicherung" },
@@ -9,11 +11,12 @@ const badges = [
   { src: "/images/partner/barmenia-gothaer-versicherung.webp", alt: "Barmenia Gothaer Versicherung" },
   { src: "/images/partner/continentale-versicherung.webp", alt: "Die Continentale Versicherung" },
 ];
+const mitMassen = await Promise.all(badges.map(async (b) => ({ ...b, masse: await bildmasse(b.src) })));
 ---
 <div class="badges-marquee" role="img" aria-label="Versicherungspartner: R+V, RheinLand, Allianz, ERGO, LVM, AXA, Barmenia Gothaer, Die Continentale">
   <div class="badges-track">
-    {badges.map((b) => <img src={b.src} alt={b.alt} title={b.alt} loading="lazy" />)}
-    {badges.map((b) => <img src={b.src} alt={b.alt} title={b.alt} loading="lazy" aria-hidden="true" />)}
+    {mitMassen.map((b) => <img src={b.src} alt={b.alt} title={b.alt} {...b.masse} loading="lazy" />)}
+    {mitMassen.map((b) => <img src={b.src} alt={b.alt} title={b.alt} {...b.masse} loading="lazy" aria-hidden="true" />)}
   </div>
 </div>
 

@@ -5,8 +5,12 @@ import CallButton from '../components/CallButton.astro';
 import CityLinkGrid from '../components/CityLinkGrid.astro';
 import FaqAccordion from '../components/FaqAccordion.astro';
 import Breadcrumb from '../components/Breadcrumb.astro';
+import { bildmasse } from '../lib/bilder';
 
 const { title, heroSubtitle, metaDescription, heroImage, techniquesHeading, techniquesImage, techniques, cities, citiesHeading, citiesIntro, faq, serviceType, relatedPosts, ortsseiten = [], ogImage } = Astro.props;
+
+const heroMasse = await bildmasse(heroImage);
+const techniquesMasse = await bildmasse(techniquesImage);
 
 const pageUrl = new URL(Astro.url.pathname, Astro.site).toString();
 const homeUrl = new URL('/', Astro.site).toString();
@@ -77,7 +81,7 @@ const combinedJsonLd = JSON.stringify(jsonLdBlocks);
       </div>
       {heroImage && (
         <div class="content-photo">
-          <img src={heroImage} alt={title} title={title} loading="lazy" />
+          <img src={heroImage} alt={title} title={title} {...heroMasse} loading="lazy" />
         </div>
       )}
     </div>
@@ -88,7 +92,7 @@ const combinedJsonLd = JSON.stringify(jsonLdBlocks);
       <div class="container content-grid reverse">
         {techniquesImage && (
           <div class="content-photo">
-            <img src={techniquesImage} alt={techniquesHeading} title={techniquesHeading} loading="lazy" />
+            <img src={techniquesImage} alt={techniquesHeading} title={techniquesHeading} {...techniquesMasse} loading="lazy" />
           </div>
         )}
         <div class="prose">

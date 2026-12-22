@@ -6,6 +6,7 @@ import DistrictGrid from '../components/DistrictGrid.astro';
 import FaqAccordion from '../components/FaqAccordion.astro';
 import CityLinkGrid from '../components/CityLinkGrid.astro';
 import { getCollection } from 'astro:content';
+import { bildmasse } from '../lib/bilder';
 
 const {
   name,
@@ -23,6 +24,11 @@ const {
   geoLat,
   geoLng,
 } = Astro.props;
+
+const introMasse = await bildmasse(introImage);
+const districtMasse = await bildmasse(districtImage);
+const fleetImage = '/images/bautrocknung/fahrzeug-geraete.webp';
+const fleetMasse = await bildmasse(fleetImage);
 
 const pageUrl = new URL(Astro.url.pathname, Astro.site).toString();
 // Eigene Leistungsseiten für einzelne Städte (interne Verlinkung)
@@ -111,7 +117,7 @@ const guideLinks = [
       </div>
       {introImage && (
         <div class="content-photo">
-          <img src={introImage} alt={`Bautrocknung in ${name}`} title={`Bautrocknung in ${name}`} loading="lazy" />
+          <img src={introImage} alt={`Bautrocknung in ${name}`} title={`Bautrocknung in ${name}`} {...introMasse} loading="lazy" />
         </div>
       )}
     </div>
@@ -122,7 +128,7 @@ const guideLinks = [
   <div class={`container content-grid reverse ${districtImage ? '' : 'single'}`}>
     {districtImage && (
       <div class="content-photo">
-        <img src={districtImage} alt={`Stadtteile in ${name}`} title={`Stadtteile in ${name}`} loading="lazy" />
+        <img src={districtImage} alt={`Stadtteile in ${name}`} title={`Stadtteile in ${name}`} {...districtMasse} loading="lazy" />
       </div>
     )}
     <div class="prose">
@@ -144,7 +150,7 @@ const guideLinks = [
       )}
     </div>
     <div class="content-photo">
-      <img src="/images/bautrocknung/fahrzeug-geraete.jpg" alt={`Unser Team und Equipment im Einsatz in ${name}`} title={`Unser Team und Equipment im Einsatz in ${name}`} loading="lazy" />
+      <img src={fleetImage} alt={`Unser Team und Equipment im Einsatz in ${name}`} title={`Unser Team und Equipment im Einsatz in ${name}`} {...fleetMasse} loading="lazy" />
     </div>
   </div>
 </section>
