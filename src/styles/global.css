@@ -64,6 +64,15 @@ a { color: var(--color-primary); }
 .prose li { margin-bottom: .4rem; }
 /* Bilder im Artikeltext nie breiter als die Textspalte */
 .prose img { display: block; max-width: 100%; height: auto; border-radius: var(--radius); }
+/* Lange Woerter trennen statt ueber den Rand laufen lassen */
+.prose :is(h1, h2, h3) { overflow-wrap: break-word; hyphens: auto; hyphenate-limit-chars: 12 5 5; }
+@media (max-width: 600px) {
+    .prose h1 { font-size: clamp(1.7rem, 8.2vw, 2.4rem); }
+    .prose h2 { font-size: clamp(1.4rem, 6.6vw, 1.8rem); }
+    /* Breite Tabellen: kleinere Schrift, notfalls in sich seitlich scrollbar */
+    .prose table { display: block; max-width: 100%; overflow-x: auto; font-size: .88rem; }
+    .prose :is(th, td) { hyphens: auto; text-align: left; vertical-align: top; padding: .5rem .4rem .5rem 0; border-bottom: 1px solid var(--color-border); }
+}
 
 .eyebrow {
     display: inline-flex;
