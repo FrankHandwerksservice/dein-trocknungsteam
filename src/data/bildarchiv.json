@@ -83,7 +83,9 @@
       "breite": 1536,
       "hoehe": 1024,
       "herkunft": "eigenes Bild",
-      "verwendet_in": []
+      "verwendet_in": [
+        "wasserschaden-kueche-ursachen-sofortmassnahmen"
+      ]
     },
     {
       "datei": "/images/archiv/bautrocknung-rohbau-trocknungsgeraete.webp",
@@ -258,7 +260,9 @@
       "breite": 2000,
       "hoehe": 1334,
       "herkunft": "eigenes Bild (Bestand)",
-      "verwendet_in": []
+      "verwendet_in": [
+        "wasserschaden-kueche-ursachen-sofortmassnahmen"
+      ]
     },
     {
       "datei": "/images/sanierung/bodenverlegung.webp",
