@@ -2,7 +2,7 @@
 title: "Wasserschaden – was tun? Die ersten Schritte nach Rohrbruch und Leckage"
 metaDescription: "Wasserschaden entdeckt? Zuerst Wasser abstellen und Strom sichern, dann Fachbetrieb und Versicherung informieren. Die wichtigsten Sofortmaßnahmen im Überblick."
 pubDate: 2026-10-05
-dateModified: 2026-10-05
+dateModified: 2026-12-25
 heroImage: "/images/bautrocknung/trocknungsgeraet-flur.webp"
 themen: ["soforthilfe", "versicherung"]
 author: "Philipp Frank"
@@ -51,6 +51,19 @@ Melden Sie den Schaden Ihrer Versicherung möglichst noch am selben Tag – eine
 ## Wann ist ein Fachbetrieb für Leckortung und Trocknung nötig?
 
 Sobald Wasser in Wände, Estrich oder Dämmschicht eingedrungen ist, reicht Lüften und Aufwischen nicht aus. Feuchtigkeit, die unentdeckt in der Bausubstanz verbleibt, begünstigt Schimmelbildung oft schon nach wenigen Tagen. Ein Fachbetrieb lokalisiert die Ursache zerstörungsfrei – etwa mit Thermografie, akustischer Leckortung oder Tracergas – und legt anschließend fest, welche Trocknungsmaßnahmen notwendig sind.
+
+## Wie läuft eine Wasserschadenbeseitigung ab?
+
+Eine Wasserschadenbeseitigung folgt einer festen Reihenfolge: erst die Ursache finden, dann trocknen, dann wiederherstellen. So wird nichts verschlossen, was noch feucht ist.
+
+1. **Ersteinschätzung:** Der Fachbetrieb sieht sich den Schaden an und klärt, welche Bereiche betroffen sind.
+2. **Leckortung:** Die Ursache wird gesucht und eingegrenzt, damit kein weiteres Wasser nachläuft.
+3. **Technische Trocknung:** Estrich, Dämmschicht und Wände werden getrocknet, die Messwerte laufend protokolliert.
+4. **Rückbau:** Beschädigte Materialien werden entfernt.
+5. **Wiederaufbau:** Trockenbau, Malerarbeiten und neue Bodenbeläge folgen erst nach vollständiger Trocknung.
+6. **Übergabe:** Sie erhalten die sanierten Räume und die Dokumentation für Ihre Versicherung.
+
+Wie das aus einer Hand aussieht, lesen Sie im Ratgeber zur [Wasserschadensanierung vom Leck bis zum neuen Anstrich](/wasserschaden-sanierung-aus-einer-hand-vom-leck-bis-zum-neuen-anstrich/). Einen Überblick über unsere Leistung gibt die Seite [Wiederherstellung nach Wasserschaden](/wiederherstellung/).
 
 ## Typische Fehler in der ersten Stunde
 

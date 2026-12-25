@@ -45,6 +45,10 @@ Die Ursache muss in jedem Fall gefunden werden – reine Oberflächentrocknung l
 
 Die Gefahr liegt im Verborgenen: Feuchte Dämmstoffe bieten Schimmel und Bakterien gute Bedingungen. Sporen gelangen über Risse, Randfugen, Installationsschächte oder Steckdosen in den Raum und können Allergien, Kopfschmerzen oder Atemwegsprobleme auslösen. Das [Umweltbundesamt](https://www.umweltbundesamt.de/themen/gesundheit/umwelteinfluesse-auf-den-menschen/schimmel) empfiehlt, Schimmelursachen konsequent zu beseitigen.
 
+### Wie erkenne ich Schimmel unter dem Estrich?
+
+Schimmel unter dem Estrich erkennen Sie meist nicht direkt, sondern an seinen Folgen: an einem dauerhaft modrigen Geruch und an Flecken oder Verfärbungen an Randfugen, Sockelleisten und unteren Wandbereichen. Sicher feststellen lässt sich die Feuchte im Bodenaufbau nur mit Messungen, etwa einer Bohrlochmessung in Estrich und Dämmschicht (siehe unten). Bei Verdacht sollten Sie deshalb nicht selbst öffnen, sondern messen lassen.
+
 Anhydritestrich kann bei längerem Wasserkontakt aufquellen und Festigkeit verlieren; Zementestrich ist robuster, aber nicht immun. Im Keller zeigen sich oft Ausblühungen, Risse mit weißen Rändern, kalte Wand-Boden-Anschlüsse und Schäden an Putz oder Metallteilen.
 
 ## Wie ein verborgener Wasserschaden festgestellt wird

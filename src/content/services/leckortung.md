@@ -9,7 +9,7 @@ techniques: [{label: "Thermografie", text: "Mit einer Wärmebildkamera lassen si
 faq:
   - q: "Was kostet eine Leckortung?"
     a: "Die Kosten hängen vom Aufwand, der Zugänglichkeit der Leitungen und der eingesetzten Messtechnik ab. Ist die Ursache ein versicherter Leitungswasserschaden, übernimmt in der Regel die Gebäudeversicherung die Kosten der Leckortung. Wir erstellen Ihnen gerne vorab eine transparente Einschätzung."
-  - q: "Wie funktioniert eine zerstörungsfreie Leckortung?"
+  - q: "Wie funktioniert eine Leckortung ohne Zerstörung?"
     a: "Mit Verfahren wie Thermografie, akustischer Leckortung, Tracergas und Endoskopie lokalisieren wir die Schadstelle punktgenau, ohne Wände aufzustemmen oder Böden großflächig zu öffnen."
   - q: "Wie schnell sind Sie bei einem Wasserschaden vor Ort?"
     a: "In der Regel sind wir innerhalb von 24 Stunden, bei akuten Notfällen häufig noch am selben Tag bei Ihnen – in Neuss, Grevenbroich, Düsseldorf, Köln und der gesamten Region."
