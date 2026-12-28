@@ -19,3 +19,6 @@ Gehostet bei Hostinger. Jeder Push auf `main` geht automatisch online (Preset As
 
 Vorab eingeplante Blogartikel (`pubDate` in der Zukunft) veröffentlicht
 `.github/workflows/scheduled-rebuild.yaml` nachts automatisch.
+
+## IndexNow (Bing)
+`.github/workflows/indexnow.yml` meldet nach jedem Push und einmal täglich neue und geänderte Seiten an Bing. Die Schlüsseldatei (32 Zeichen, `.txt`) in `public/` nicht löschen.

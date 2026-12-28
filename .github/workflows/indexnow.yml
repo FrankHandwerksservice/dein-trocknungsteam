@@ -1,0 +1,46 @@
+# Meldet neue und geänderte Seiten per IndexNow an Bing (Google nimmt daran nicht teil).
+# Läuft nach jedem Push, der die Website betrifft, und einmal täglich für Seiten, die
+# ohne eigenen Push erscheinen. Der Schlüssel ist öffentlich und kein Geheimnis:
+# Er liegt als public/4d53d520b0d4ccaca6f7448ee0723c97.txt auf der Website und darf nicht gelöscht werden.
+name: IndexNow (Bing)
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "23 7 * * *"   # 07:23 UTC = 08:23 Uhr (Winterzeit)
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: indexnow
+  cancel-in-progress: true
+
+jobs:
+  melden:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Warten, bis die Änderung online ist
+        if: github.event_name == 'push'
+        run: sleep 300
+      - name: Stand der letzten Meldung laden
+        uses: actions/cache/restore@v4
+        with:
+          path: indexnow-stand.json
+          key: indexnow-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: indexnow-
+      - name: Neue und geänderte Seiten melden
+        env:
+          SEITE: https://dein-trocknungsteam.de
+          SITEMAP: /sitemap-index.xml
+          SCHLUESSEL: 4d53d520b0d4ccaca6f7448ee0723c97
+        run: python3 .github/scripts/indexnow.py
+      - name: Stand merken
+        uses: actions/cache/save@v4
+        with:
+          path: indexnow-stand.json
+          key: indexnow-${{ github.run_id }}-${{ github.run_attempt }}
