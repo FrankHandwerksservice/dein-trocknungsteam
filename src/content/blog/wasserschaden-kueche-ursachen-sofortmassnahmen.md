@@ -50,7 +50,7 @@ Oft sind es Anschlüsse, die niemand sieht: Schläuche hinter der Spülmaschine 
 
 Läuft der Zähler weiter, obwohl nirgends Wasser entnommen wird, ist wahrscheinlich eine Leitung undicht. Steht er still, kann trotzdem ein Abfluss lecken, denn der Zähler erfasst nur Frischwasser. In beiden Fällen lässt sich die Stelle mit einer [zerstörungsfreien Leckortung](/leckortung/) eingrenzen, bevor jemand Fliesen aufstemmt.
 
-<img src="/images/leckortung/endoskopie.webp" alt="Endoskopkamera in einem Bodenablauf bei der Leckortung" width="2000" height="1334" loading="lazy" decoding="async" style="max-width:100%;height:auto" />
+<img src="/images/leckortung/endoskopie.webp" alt="Endoskopkamera in einem Bodenablauf bei der Leckortung" width="1536" height="1025" loading="lazy" decoding="async" style="max-width:100%;height:auto" />
 
 ## Kann ein kleiner Wasserschaden von allein trocknen?
 

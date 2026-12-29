@@ -52,7 +52,7 @@ Tabu sind offenes Feuer, Lötlampe, Gasbrenner oder Kerzen. Die schnelle, punktu
 
 Liegt das Leck unsichtbar in Wand oder Estrich, hilft eine zerstörungsfreie [Leckortung](/leckortung/): Mit Messtechnik wie Akustik oder Thermografie lässt sich die Schadstelle eingrenzen, ohne großflächig zu öffnen. Mehr dazu lesen Sie in unserem Beitrag [Leckortung bei Wasserschaden](/leckortung-bei-wasserschaden-leckagen-schnell-finden/).
 
-![Akustische Leckortung: Techniker horcht mit Bodenmikrofon und Kopfhörer nach einem Rohrleck](/images/archiv/leckortung-akustik-bad.webp)
+<p><img src="/images/archiv/leckortung-akustik-bad.webp" alt="Akustische Leckortung: Techniker horcht mit Bodenmikrofon und Kopfhörer nach einem Rohrleck" width="1408" height="1008" loading="lazy" decoding="async" style="max-width:100%;height:auto" /></p>
 
 ## Wenn Wasser in Wand oder Boden gelaufen ist
 

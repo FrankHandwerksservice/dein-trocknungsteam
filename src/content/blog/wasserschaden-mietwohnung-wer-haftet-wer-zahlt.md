@@ -86,7 +86,7 @@ Den Strom für die Trocknung müssen Sie als Mieter in der Regel nicht dauerhaft
 
 Luftentfeuchter und Ventilatoren laufen oft rund um die Uhr, manchmal über Wochen. Notieren Sie deshalb den Zählerstand bei Aufbau und Abbau der Geräte. Manche Trockner haben einen eingebauten Stromzähler, der den Verbrauch je Gerät genau erfasst. Fragen Sie den Fachbetrieb danach. Wie die Kosten der Trocknung insgesamt verteilt werden, lesen Sie unter [Wer zahlt die Bautrocknung?](/wer-zahlt-die-bautrocknung-nach-einem-wasserschaden/).
 
-![Feuchtemessung an einer Badwand mit Messgerät und Elektrode](/images/archiv/feuchtemessung-bad-messgeraet.webp)
+<p><img src="/images/archiv/feuchtemessung-bad-messgeraet.webp" alt="Feuchtemessung an einer Badwand mit Messgerät und Elektrode" width="1600" height="1064" loading="lazy" decoding="async" style="max-width:100%;height:auto" /></p>
 
 Zur Trocknung gehört auch die Kontrolle: Bei einer fachgerechten [Bautrocknung](/bautrocknung/) wird die Feuchte in Wand und Boden regelmäßig gemessen und protokolliert. Das Protokoll hilft später allen Beteiligten, auch gegenüber den Versicherungen.
 
