@@ -33,10 +33,17 @@ def hole(url):
         return 0, ""
 
 
+def spaeter(grund):
+    """Vorübergehende Störung (Website oder IndexNow kurz nicht erreichbar): kein Fehler.
+    Der Stand wird nicht gespeichert, der nächste Lauf meldet alles nach."""
+    print(f"::warning::{grund} – wird beim nächsten Lauf nachgeholt")
+    sys.exit(0)
+
+
 def sitemap_urls(url, tiefe=0):
     status, text = hole(url)
     if status != 200:
-        sys.exit(f"Sitemap {url}: HTTP {status}")
+        spaeter(f"Sitemap {url}: HTTP {status}")
     orte = [o.strip().replace("&amp;", "&") for o in re.findall(r"<loc>(.*?)</loc>", text, re.S)]
     if "<sitemapindex" in text and tiefe < 2:
         return [u for o in orte for u in sitemap_urls(o, tiefe + 1)]
@@ -60,7 +67,9 @@ def main():
         if n < VERSUCHE - 1:
             time.sleep(60)
     else:
-        sys.exit(f"Schlüsseldatei nicht online: {ort} (HTTP {status})")
+        if status in (0, 403, 429) or status >= 500:
+            spaeter(f"Schlüsseldatei nicht erreichbar: {ort} (HTTP {status})")
+        sys.exit(f"Schlüsseldatei fehlt oder ist falsch: {ort} (HTTP {status})")
 
     alt = {}
     if os.path.exists(STAND):
@@ -69,7 +78,7 @@ def main():
 
     urls = [u for u in dict.fromkeys(sitemap_urls(SEITE + SITEMAP)) if urlsplit(u).netloc == HOST]
     if not urls:
-        sys.exit("Keine Seiten in der Sitemap gefunden")
+        spaeter("Keine Seiten in der Sitemap gefunden")
     neu, melden = {}, []
     for u in urls:
         status, html = hole(u)
@@ -95,7 +104,12 @@ def main():
             with urllib.request.urlopen(anfrage, timeout=30) as a:
                 print(f"IndexNow: HTTP {a.status}")
         except urllib.error.HTTPError as f:
-            sys.exit(f"IndexNow hat abgelehnt: HTTP {f.code} {f.read()[:300].decode('utf-8', 'replace')}")
+            text = f.read()[:300].decode('utf-8', 'replace')
+            if f.code == 429 or f.code >= 500:
+                spaeter(f"IndexNow vorübergehend nicht verfügbar: HTTP {f.code} {text}")
+            sys.exit(f"IndexNow hat abgelehnt: HTTP {f.code} {text}")
+        except (urllib.error.URLError, OSError) as f:
+            spaeter(f"IndexNow nicht erreichbar: {f}")
     # Erst nach erfolgreicher Meldung merken, sonst versucht es der nächste Lauf erneut.
     with open(STAND, "w", encoding="utf-8") as d:
         json.dump(neu, d, indent=0, sort_keys=True)
