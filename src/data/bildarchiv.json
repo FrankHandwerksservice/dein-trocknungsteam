@@ -49,7 +49,9 @@
       "breite": 1600,
       "hoehe": 893,
       "herkunft": "eigenes Bild",
-      "verwendet_in": []
+      "verwendet_in": [
+        "wasserschaden-decke-ursache-finden-trocknen"
+      ]
     },
     {
       "datei": "/images/archiv/luftentfeuchter-ventilatoren-wohnraum.webp",
@@ -197,7 +199,8 @@
       "hoehe": 600,
       "herkunft": "eigenes Bild (Bestand)",
       "verwendet_in": [
-        "wer-zahlt-die-bautrocknung-nach-einem-wasserschaden"
+        "wer-zahlt-die-bautrocknung-nach-einem-wasserschaden",
+        "wasserschaden-decke-ursache-finden-trocknen"
       ]
     },
     {
@@ -378,7 +381,8 @@
       "hoehe": 1008,
       "herkunft": "Lizenzbild (nicht eigenes Team – im Text nicht als eigene Mitarbeiter bezeichnen)",
       "verwendet_in": [
-        "wasserleitung-eingefroren-was-tun"
+        "wasserleitung-eingefroren-was-tun",
+        "wasserschaden-decke-ursache-finden-trocknen"
       ]
     }
   ]
