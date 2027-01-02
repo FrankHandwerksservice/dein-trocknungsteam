@@ -1,8 +1,8 @@
 ---
 title: "Leckortung Kosten: Was kostet die Lecksuche und wer zahlt?"
-metaDescription: "Was kostet eine Leckortung und wer übernimmt die Kosten? Preisfaktoren, Versicherungsregeln und wann Sie selbst zahlen – im Überblick erklärt."
+metaDescription: "Was kostet eine Leckortung – an Wasserleitung, Fußbodenheizung oder Pool – und wer zahlt? Preisfaktoren, Versicherung, Mietwohnung und wann Sie selbst zahlen."
 pubDate: 2026-10-05
-dateModified: 2026-10-05
+dateModified: 2027-01-02
 heroImage: "/images/leckortung/thermografie.webp"
 themen: ["leckortung", "kosten", "versicherung"]
 author: "Philipp Frank"
@@ -14,6 +14,8 @@ sources:
     url: "https://shop.vds.de/download/vds-3150"
   - label: "GDV – Broschüre „Leitungswasserschäden: Wo es leckt und tropft“"
     url: "https://www.gdv.de/resource/blob/73660/df73092b4eef95efd4b80535af61845d/schadenverhuetung-broschuere-leitungswasserschaeden-data.pdf"
+  - label: "Verivox – Zahlt die Gebäudeversicherung eine Leckortung?"
+    url: "https://www.verivox.de/wohngebaeudeversicherung/ratgeber/zahlt-die-gebaeudeversicherung-eine-leckortung-1118785/"
 ---
 
 # Leckortung Kosten: Was kostet die Lecksuche und wer zahlt?
@@ -32,13 +34,27 @@ In der Branche sind je nach Aufwand, Verfahren und Zugänglichkeit unterschiedli
 - **Anfahrt und Dringlichkeit** – ein akuter Notfall außerhalb der üblichen Geschäftszeiten kann den Aufwand erhöhen.
 - **Nachfolgende Dokumentation** – ein ausführlicher, versicherungstauglicher Bericht ist Teil der Leistung und beeinflusst den Aufwand.
 
+## Was kostet eine Leckortung an Heizung oder Fußbodenheizung?
+
+Eine Leckortung an der Heizung ist meist aufwendiger als an einer frei liegenden Wasserleitung, weil die Rohre im Estrich oder in der Wand verlaufen. Bei einer [Leckortung an der Fußbodenheizung](/leckortung-fussbodenheizung/) werden die Heizkreise oft erst einzeln per Druckprüfung eingegrenzt und die Schadstelle danach mit Thermografie oder Tracergas bestimmt. Wie viele Heizkreise es gibt und wie viele Verfahren nötig sind, bestimmt deshalb den Aufwand.
+
+## Was kostet eine Leckortung am Pool?
+
+Am Pool entscheiden vor allem die Bauart des Beckens und der Verlauf der Leitungen über den Aufwand. Für Becken, Terrassen und Außenleitungen kommen andere Verfahren zum Einsatz als im Haus, etwa Widerstands-, Nebel- oder Rauchgasverfahren ([mehr zu den Verfahren der Leckortung](/leckortung-bei-wasserschaden-leckagen-schnell-finden/)). Ob die Versicherung zahlt, hängt davon ab, ob der Pool und seine Leitungen im Vertrag mitversichert sind.
+
 ## Übernimmt die Versicherung die Kosten der Leckortung?
 
-Bei einem versicherten Leitungswasserschaden – etwa durch Rohrbruch, eine undichte Heizungsleitung oder eine defekte [Fußbodenheizung](/leckortung-fussbodenheizung/) – übernimmt in der Regel die **Gebäudeversicherung** die Kosten der Leckortung, sofern der Schaden plötzlich und unvorhergesehen eingetreten ist. Das gilt auch dann, wenn die Ortung selbst kein Leck findet, sofern begründeter Verdacht auf einen versicherten Schaden bestand. Eine lückenlose Dokumentation durch den Fachbetrieb erleichtert die Abrechnung mit dem Versicherer erheblich.
+Ja, wenn die Ursache versichert ist: Bei einem versicherten Leitungswasserschaden – etwa durch einen [Rohrbruch](/rohrbruch-was-tun-anzeichen-wasserzaehler-test/), eine undichte Heizungsleitung oder eine defekte Fußbodenheizung – übernimmt in der Regel die **Gebäudeversicherung** die Kosten der Leckortung, sofern der Schaden plötzlich und unvorhergesehen eingetreten ist. Ob die Versicherung auch zahlt, wenn die Ortung keinen versicherten Schaden bestätigt, regelt der einzelne Vertrag; das sollten Sie vorab klären. Eine lückenlose Dokumentation durch den Fachbetrieb erleichtert die Abrechnung mit dem Versicherer erheblich.
+
+Melden Sie den Schaden möglichst vor der Beauftragung bei Ihrem Versicherer. Wer ohne Absprache einen Gutachter oder eine Firma beauftragt, trägt die Kosten im ungünstigsten Fall selbst.
 
 ## Wann zahlen Sie die Leckortung selbst?
 
-Liegt kein versicherter Schaden vor – etwa bei reinem Verschleiß ohne plötzliches Schadensereignis, bei Schäden an nicht mitversicherten Anlagenteilen oder wenn keine entsprechende Versicherung besteht – tragen Sie die Kosten in der Regel selbst. Auch bei Mietobjekten ist zu klären, ob die Gebäudeversicherung des Vermieters oder, bei Eigenverschulden, eine Haftpflichtversicherung zuständig ist. Im Zweifel lohnt sich vorab ein Anruf bei Ihrem Versicherer.
+Liegt kein versicherter Schaden vor – etwa bei reinem Verschleiß ohne plötzliches Schadensereignis, bei Schäden an nicht mitversicherten Anlagenteilen oder wenn keine entsprechende Versicherung besteht – tragen Sie die Kosten in der Regel selbst. Im Zweifel lohnt sich vorab ein Anruf bei Ihrem Versicherer.
+
+## Wer zahlt die Leckortung in der Mietwohnung?
+
+In der Mietwohnung gehören Leitungen und Heizung zum Gebäude, zuständig ist deshalb in der Regel der Vermieter mit seiner Gebäudeversicherung. Melden Sie den Verdacht sofort dem Vermieter oder der Hausverwaltung, bevor Sie selbst eine Firma beauftragen. Hat ein Mieter den Schaden selbst verursacht, kann seine Haftpflichtversicherung zuständig sein. Mehr dazu im Ratgeber [Wasserschaden in der Mietwohnung: Wer haftet, wer zahlt?](/wasserschaden-mietwohnung-wer-haftet-wer-zahlt/)
 
 ## Was ist im Preis einer professionellen Leckortung enthalten?
 

@@ -1,12 +1,24 @@
 ---
-title: "Leckortung Fußbodenheizung"
-metaDescription: "Undichte Fußbodenheizung? So erkennen Sie die Warnzeichen und wie moderne, zerstörungsfreie Leckortung die Schadstelle präzise findet."
+title: "Leckortung Fußbodenheizung: Leck erkennen und gezielt orten"
+metaDescription: "Fußbodenheizung undicht? Warnzeichen, was Sie sofort tun sollten, wie die Leckortung ohne Aufstemmen funktioniert und wann die Versicherung zahlt."
 pubDate: 2026-05-27
+dateModified: 2027-01-02
 heroImage: "/images/leckortung/thermografie.webp"
 themen: ["leckortung", "fussbodenheizung", "estrich"]
+sources:
+  - label: "Verbraucherzentrale Rheinland-Pfalz – Heizung mit Qualität"
+    url: "https://www.verbraucherzentrale-rlp.de/node/46043"
+  - label: "Verivox – Zahlt die Gebäudeversicherung eine Leckortung?"
+    url: "https://www.verivox.de/wohngebaeudeversicherung/ratgeber/zahlt-die-gebaeudeversicherung-eine-leckortung-1118785/"
+  - label: "Verivox – Sind Schäden an der Fußbodenheizung versichert?"
+    url: "https://www.verivox.de/wohngebaeudeversicherung/ratgeber/sind-schaeden-an-der-fussbodenheizung-versichert-1118240/"
+  - label: "Hausjournal – Anzeichen einer undichten Fußbodenheizung (Stand 10/2024)"
+    url: "https://www.hausjournal.net/fussbodenheizung-undicht"
 ---
 
 # Leckortung Fußbodenheizung: Schäden frühzeitig erkennen und gezielt beheben
+
+Eine Leckortung an der Fußbodenheizung findet die undichte Stelle im Heizrohr, ohne den ganzen Boden zu öffnen: Zuerst werden die Heizkreise per Druckprüfung eingegrenzt, dann wird die Schadstelle mit Thermografie, Tracergas oder Akustik genau bestimmt. Geöffnet wird danach nur ein kleines Feld direkt über dem Leck.
 
 Eine undichte Fußbodenheizung gehört zu den unangenehmsten Wasserschäden im Gebäude. Häufig bleibt ein Leck über Wochen oder sogar Monate unbemerkt, da die Leitungen unsichtbar im Bodenaufbau verlaufen. Die Folge sind durchfeuchtete Estriche, beschädigte Bodenbeläge, Schimmelbildung und steigende Heizkosten. Mit modernen Verfahren wie Thermografie, Druckprüfung und zerstörungsfreier Ortung lassen sich Leckagen heute präzise lokalisieren – oftmals ohne großflächige Öffnung des Bodens.
 
@@ -26,7 +38,7 @@ Da die Rohre [unter dem Estrich](/wasserschaden-unter-dem-estrich/) verlaufen, b
 
 ## Typische Schadensbilder einer undichten Fußbodenheizung
 
-**Ständiger Druckverlust der Heizungsanlage:** Muss die Heizung regelmäßig nachgefüllt werden, kann das zusammen mit einem stetigen Druckabfall auf ein Leck im Heizkreis hindeuten. Zeigt das Manometer am Heizkessel weniger als 1,5 Bar an, ist das ein deutliches Warnzeichen – besonders, wenn kein sichtbarer Wasserverlust an Heizkörpern oder Armaturen vorliegt.
+**Ständiger Druckverlust der Heizungsanlage:** Muss die Heizung regelmäßig nachgefüllt werden, kann das zusammen mit einem stetigen Druckabfall auf ein Leck im Heizkreis hindeuten. Üblich ist laut Verbraucherzentrale ein Anlagendruck von ein bis zwei Bar, unter ein Bar sollte er nie sinken. Fällt der Druck immer wieder ab, ohne dass an Heizkörpern oder Armaturen Wasser austritt, ist das ein deutliches Warnzeichen.
 
 **Feuchte oder warme Stellen am Boden:** Lokale Erwärmungen oder ungewöhnlich feuchte Flecken auf dem Fußboden können auf austretendes Heizungswasser hinweisen.
 
@@ -35,6 +47,10 @@ Da die Rohre [unter dem Estrich](/wasserschaden-unter-dem-estrich/) verlaufen, b
 **Muffiger Geruch oder Schimmelbildung:** Dringt Feuchtigkeit in die Dämmschicht oder angrenzende Bauteile ein, entstehen oft Schimmel und unangenehme Gerüche.
 
 **Höhere Heizkosten:** Eine beschädigte Fußbodenheizung arbeitet ineffizient und gibt Wärme weniger gleichmäßig ab, wodurch der Energieverbrauch spürbar steigt.
+
+## Was tun, wenn die Fußbodenheizung undicht ist?
+
+Notieren Sie den Druck am Manometer über einige Tage und wie oft Sie nachfüllen müssen. Achten Sie auf feuchte Stellen am Boden und an den Wänden. Bohren oder stemmen Sie nicht auf Verdacht, sondern beauftragen Sie eine [Leckortung](/leckortung/). Informieren Sie vorher Ihre Gebäudeversicherung, in der Mietwohnung den Vermieter. Tritt sichtbar Wasser aus, schließen Sie die Wasserzufuhr der Heizung.
 
 ## Warum eine professionelle Leckortung wichtig ist
 
@@ -61,13 +77,13 @@ Nach einer Leckage dringt Feuchtigkeit häufig in die Dämmschicht unter dem Est
 
 Wurde die Schadstelle lokalisiert, wird der Boden gezielt an der betroffenen Stelle geöffnet, die defekte Leitung freigelegt und repariert, die Dämmschicht geprüft, bei Bedarf eine technische Trocknung durchgeführt und der Boden wiederhergestellt. Durch die präzise Ortung bleiben die Eingriffe meist auf ein Minimum beschränkt.
 
-Ist Wasser in den Estrich oder die Dämmschicht eingedrungen, reicht eine einfache Oberflächentrocknung meist nicht aus. Dann wird eine professionelle Dämmschichttrocknung notwendig, bei der leistungsstarke Trocknungsgeräte und Seitenkanalverdichter die Feuchtigkeit kontrolliert aus dem Bodenaufbau entfernen.
+Ist Wasser in den Estrich oder die Dämmschicht eingedrungen, reicht eine einfache Oberflächentrocknung meist nicht aus. Dann wird eine professionelle [Estrichdämmschichttrocknung](/estrichdaemmschichttrocknung-ablauf-dauer-kosten/) notwendig, bei der leistungsstarke Trocknungsgeräte und Seitenkanalverdichter die Feuchtigkeit kontrolliert aus dem Bodenaufbau entfernen.
 
 ## Kosten und Versicherung
 
 Die [Kosten einer Leckortung](/leckortung-kosten-wer-zahlt/) hängen vom Umfang des Schadens, der Zugänglichkeit der Leitungen, der Anzahl der Heizkreise und den eingesetzten Verfahren ab – pauschale Preise lassen sich deshalb nur schwer nennen. Eine frühzeitige Leckortung reduziert die Gesamtkosten meist erheblich, da größere Folgeschäden vermieden werden.
 
-In vielen Fällen übernimmt die [Gebäudeversicherung](/gebaeudeversicherung-bei-wasserschaden-wer-zahlt-was/) die Kosten, da Wasserschäden durch eine defekte Fußbodenheizung bei einem versicherten Leitungswasserschaden in der Regel eingeschlossen sind. Dazu zählen typischerweise Leckortung, Öffnungskosten, Reparatur der beschädigten Leitung, technische Trocknung und Wiederherstellung. Nicht übernommen werden in der Regel Schäden durch fehlende Wartung, bereits länger bekannte Mängel oder rein altersbedingten Verschleiß ohne akuten Leitungswasseraustritt. Eine vollständige und nachvollziehbare Dokumentation des Schadens ist deshalb besonders wichtig.
+In vielen Fällen übernimmt die [Gebäudeversicherung](/gebaeudeversicherung-bei-wasserschaden-wer-zahlt-was/) die Kosten, da Wasserschäden durch eine defekte Fußbodenheizung bei einem versicherten Leitungswasserschaden in der Regel eingeschlossen sind. Dazu zählen typischerweise Leckortung, Öffnungskosten, Reparatur der beschädigten Leitung, technische Trocknung und Wiederherstellung. Nicht übernommen werden in der Regel Schäden durch fehlende Wartung, bereits länger bekannte Mängel oder rein altersbedingten Verschleiß ohne akuten Leitungswasseraustritt. Eine vollständige und nachvollziehbare Dokumentation des Schadens ist deshalb besonders wichtig. Prüfen Sie außerdem im Vertrag, ob die Fußbodenheizung ausdrücklich mitversichert ist. In der Mietwohnung gehört die Heizung zum Gebäude, zuständig ist dann in der Regel der Vermieter.
 
 ## Warum schnelles Handeln entscheidend ist
 
@@ -75,4 +91,4 @@ Je länger eine Undichtigkeit unentdeckt bleibt, desto größer werden die Folge
 
 ## Fazit
 
-Eine undichte Fußbodenheizung sollte niemals unterschätzt werden. Moderne Verfahren wie Thermografie, Druckprüfung und Formiergasortung ermöglichen heute eine präzise und zerstörungsfreie Ortung ohne unnötige Beschädigungen. Durch die genaue Lokalisierung der Schadstelle können Reparaturen gezielt durchgeführt und Folgeschäden minimiert werden – gleichzeitig erhöht eine professionelle Schadenanalyse die Chancen auf eine Kostenübernahme durch die Versicherung. Bei akutem Verdacht sollten Sie die Hauptwasserzufuhr der Heizung schließen und zeitnah einen Fachbetrieb kontaktieren.
+Eine undichte Fußbodenheizung sollte niemals unterschätzt werden. Moderne Verfahren wie Thermografie, Druckprüfung und Formiergasortung ermöglichen heute eine präzise und zerstörungsfreie Ortung ohne unnötige Beschädigungen. Durch die genaue Lokalisierung der Schadstelle können Reparaturen gezielt durchgeführt und Folgeschäden minimiert werden – gleichzeitig erhöht eine professionelle Schadenanalyse die Chancen auf eine Kostenübernahme durch die Versicherung. Ist der Boden bereits nass, folgt die [technische Bautrocknung](/bautrocknung/). Bei akutem Verdacht sollten Sie die Hauptwasserzufuhr der Heizung schließen und zeitnah einen Fachbetrieb kontaktieren.

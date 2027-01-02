@@ -2,7 +2,7 @@
 title: "Estrichdämmschichttrocknung: Ablauf, Dauer und Kosten"
 metaDescription: "Wasser unter dem Estrich? Die Estrichdämmschichttrocknung entfernt Feuchtigkeit in der Dämmschicht ohne Aufstemmen. Ablauf, Dauer und Kostenfaktoren im Überblick."
 pubDate: 2026-10-05
-dateModified: 2026-10-05
+dateModified: 2027-01-02
 heroImage: "/images/leckortung/messtechnik.webp"
 themen: ["bautrocknung", "estrich", "kosten"]
 author: "Philipp Frank"
@@ -14,11 +14,13 @@ sources:
     url: "https://www.bmluk.gv.at/dam/jcr:30b20f2e-5711-408c-b7e2-1a0fa2419182/Leitfaden_Bauteiltrocknung_2019.pdf"
   - label: "VdS 3150 – Richtlinien zur Sach-Schadensanierung"
     url: "https://shop.vds.de/download/vds-3150"
+  - label: "Haustechnikdialog – Estrich-Dämmschicht-Trocknung (09/2026)"
+    url: "https://www.haustechnikdialog.de/SHKwissen/3198/Estrich-Daemmschicht-Trocknung"
 ---
 
 # Estrichdämmschichttrocknung: Ablauf, Dauer und Kosten
 
-Eine Estrichdämmschichttrocknung entfernt Feuchtigkeit, die unter den Estrich in die Dämmschicht eingedrungen ist – meist nach einem Rohrbruch, einer undichten [Fußbodenheizung](/leckortung-fussbodenheizung/) oder länger unbemerkter Leckage. Sie kommt ohne großflächiges Aufstemmen aus und dauert je nach Estrichtyp und Schadensumfang mehrere Tage bis zu einigen Wochen.
+Eine Estrichdämmschichttrocknung entfernt Feuchtigkeit, die unter den Estrich in die Dämmschicht eingedrungen ist – meist nach einem Rohrbruch, einer undichten [Fußbodenheizung](/leckortung-fussbodenheizung/) oder länger unbemerkter Leckage. Anders als bei der reinen Estrichaustrocknung, bei der nur der Estrich selbst trocknen muss, wird hier die Luft gezielt durch die Dämmschicht geführt. Sie kommt ohne großflächiges Aufstemmen aus und dauert je nach Estrichtyp und Schadensumfang mehrere Tage bis zu einigen Wochen.
 
 ## Was ist eine Estrichdämmschichttrocknung?
 
@@ -26,11 +28,14 @@ Unter dem Estrich liegt eine Dämmschicht, die Wasser aufsaugt wie ein Schwamm u
 
 ## Wie läuft die Trocknung ab?
 
-Zwei Verfahren kommen je nach Situation zum Einsatz:
+Für die Trocknung werden kleine Bohrungen in den Estrich gesetzt oder die Randfugen genutzt. Dann kommen zwei Verfahren in Frage:
 
-**Lochrandverfahren (Bohrlochmethode).** Am Rand des durchfeuchteten Bereichs werden kleine Bohrlöcher in den Estrich gesetzt. Über diese Löcher wird trockene, erwärmte Luft in die Dämmschicht eingebracht oder Feuchtigkeit abgesaugt, bis die Zielfeuchte erreicht ist.
+| Verfahren | So funktioniert es | Wann es passt |
+| --- | --- | --- |
+| Unterdruckverfahren (Saugverfahren) | Feuchte Luft wird über die Bohrungen aus der Dämmschicht abgesaugt, trockene Raumluft strömt über Randfugen oder Entlastungsbohrungen nach. Ein Wasserabscheider und Filter reinigen die abgesaugte Luft. | Stand der Technik und heute fast ausschließlich eingesetzt, weil Sporen und Staub nicht in die Raumluft gelangen |
+| Überdruckverfahren (Druckverfahren) | Trockene, erwärmte Luft wird über die Bohrungen in die Dämmschicht gedrückt und entweicht über die Randfuge. | Seltener eingesetzt, weil dabei, vor allem bei älteren Schäden, Sporen und Staub in die Raumluft gelangen können |
 
-**Unterflur-Verfahren mit Folienabdichtung.** Bei größeren Flächen wird der Bereich mit Folie abgedichtet und mit Über- oder Unterdruck durchströmt, sodass die Luft gezielt durch die Dämmschicht geführt wird.
+Liegt im betroffenen Bereich eine Fußbodenheizung, werden die Rohre vor dem Bohren geortet, etwa per Thermografie.
 
 Welches Verfahren sinnvoll ist, hängt von der Größe und Zugänglichkeit des betroffenen Bereichs sowie vom Estrichtyp ab. Vor Beginn wird der Umfang der Durchfeuchtung mit Feuchtigkeitsmessgeräten kartiert, damit nur die tatsächlich betroffene Fläche behandelt wird.
 
@@ -46,7 +51,11 @@ Die Dauer hängt stark vom Estrichtyp ab: Zementestrich speichert Feuchtigkeit l
 - **Trocknungsdauer und Gerätelaufzeit** – Gerätemiete und Stromverbrauch steigen mit der benötigten Zeit.
 - **Nachbehandlung** – je nach Befund kann eine zusätzliche Desinfektion der Dämmschicht notwendig sein.
 
-Bei einem versicherten Leitungswasserschaden übernimmt in der Regel die [Gebäudeversicherung](/gebaeudeversicherung-bei-wasserschaden-wer-zahlt-was/) auch die Kosten der Estrichdämmschichttrocknung, analog zur klassischen Bautrocknung.
+Bei einem versicherten Leitungswasserschaden übernimmt in der Regel die [Gebäudeversicherung](/gebaeudeversicherung-bei-wasserschaden-wer-zahlt-was/) auch die Kosten der Estrichdämmschichttrocknung, analog zur klassischen Bautrocknung. Was die technische Trocknung insgesamt kostet und wer sie bezahlt, erklären die Ratgeber [Bautrocknung: Kosten](/bautrocknung-kosten-was-kostet-die-technische-trocknung/) und [Wer zahlt die Bautrocknung?](/wer-zahlt-die-bautrocknung-nach-einem-wasserschaden/).
+
+## Reicht ein normaler Luftentfeuchter?
+
+Nein. Ein einfacher Raumentfeuchter trocknet nur die Raumluft und die Oberflächen, die Feuchtigkeit in der Dämmschicht erreicht er nicht. Dafür braucht es Geräte, die die Luft aktiv durch die Dämmschicht saugen oder drücken. Warum ein Ventilator oder Heizlüfter ebenfalls nicht ausreicht, lesen Sie im Beitrag [Effiziente Bautrocknung](/effiziente-bautrocknung-warum-der-einfache-ventilator-nicht-ausreicht/).
 
 ## Risiken bei unsachgemäßer Trocknung
 
@@ -54,4 +63,4 @@ Wird die Dämmschicht nur oberflächlich oder zu kurz getrocknet, bleibt häufig
 
 ## Fazit
 
-Eine Estrichdämmschichttrocknung ist immer dann notwendig, wenn Wasser in die Dämmschicht unter dem Estrich eingedrungen ist – meist nach einem Rohrbruch oder einer undichten Fußbodenheizung. Dauer und Kosten hängen stark von Estrichtyp, Fläche und Durchfeuchtungsgrad ab und lassen sich erst nach einer Vor-Ort-Einschätzung seriös beziffern. Dein Trocknungsteam führt Estrichdämmschichttrocknungen im Rhein-Kreis Neuss mit laufender Erfolgskontrolle durch, bis die Zielfeuchte zuverlässig erreicht ist.
+Eine Estrichdämmschichttrocknung ist immer dann notwendig, wenn Wasser in die Dämmschicht unter dem Estrich eingedrungen ist – meist nach einem Rohrbruch oder einer undichten Fußbodenheizung. Dauer und Kosten hängen stark von Estrichtyp, Fläche und Durchfeuchtungsgrad ab und lassen sich erst nach einer Vor-Ort-Einschätzung seriös beziffern. Dein Trocknungsteam führt Estrichdämmschichttrocknungen als Teil der [Bautrocknung](/bautrocknung/) im Rhein-Kreis Neuss mit laufender Erfolgskontrolle durch, bis die Zielfeuchte zuverlässig erreicht ist.
