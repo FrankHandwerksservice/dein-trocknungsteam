@@ -9,10 +9,13 @@ metaDescription: z.string(),
 heroImage: z.string().optional(),
 techniquesHeading: z.string().optional(),
 techniquesImage: z.string().optional(),
+// Spaltenköpfe: gesetzt = Darstellung als Tabelle statt als Absätze
+techniquesSpalten: z.array(z.string()).optional(),
 techniques: z.array(
 z.object({
 label: z.string(),
 text: z.string(),
+einsatz: z.string().optional(),
 })
 ).optional(),
 faq: z.array(

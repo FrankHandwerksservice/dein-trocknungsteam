@@ -1,11 +1,12 @@
 ---
-title: "Bautrocknung für Gebäude jeder Art"
+title: "Bautrocknung und Gebäudetrocknung"
 heroSubtitle: "Kontrollierte technische Trocknung nach Wasserschäden oder während der Bauphase."
-metaDescription: "Professionelle Bautrocknung nach Wasserschäden. Effiziente Trocknung mit moderner Technik zur Vermeidung von Folgeschäden."
+metaDescription: "Bautrocknung nach Wasserschaden: Verfahren, Ablauf, Dauer und Kostenfaktoren im Überblick. Mit Kontrollmessungen und Nachweis für Ihre Versicherung."
 heroImage: "/images/bautrocknung/trocknungsgeraet-wand.webp"
-techniquesHeading: "Die eingesetzten Verfahren der technischen Bautrocknung"
+techniquesHeading: "Welche Trocknungsverfahren gibt es?"
+techniquesSpalten: ["Verfahren", "Wofür?", "Typischer Einsatz"]
 techniquesImage: "/images/bautrocknung/trocknungsgeraet-detail.webp"
-techniques: [{label: "Estrichtrocknung", text: "Frisch verlegter oder durchfeuchteter Estrich wird kontrolliert getrocknet, damit der Bodenbelag rechtzeitig verlegt werden kann."}, {label: "Dämmschichttrocknung", text: "Die Dämmschicht unter dem Estrich wird mit Überdruck durchströmt, um eingeschlossene Feuchtigkeit gezielt zu entfernen."}, {label: "Hohlraumtrocknung", text: "Trockenbauwände, abgehängte Decken und Leitungsschächte werden von innen getrocknet, ohne dass Bauteile geöffnet werden müssen."}, {label: "Kondensations- und Adsorptionstrockner", text: "Je nach Raumtemperatur und Feuchtigkeitsgrad kommt die passende Trocknertechnik zum Einsatz."}, {label: "Infrarot-Flächentrocknung", text: "Heizplatten geben Wärme direkt an die feuchte Wandfläche ab und beschleunigen so die Austrocknung."}]
+techniques: [{label: "Estrichtrocknung", text: "Frisch verlegter oder durchfeuchteter Estrich wird kontrolliert getrocknet, damit der Bodenbelag rechtzeitig verlegt werden kann.", einsatz: "Neubau vor der Bodenverlegung, nasser Estrich nach einem Wasserschaden"}, {label: "Dämmschichttrocknung", text: "Die Dämmschicht unter dem Estrich wird mit Überdruck durchströmt, um eingeschlossene Feuchtigkeit gezielt zu entfernen.", einsatz: "Rohrbruch oder undichte Fußbodenheizung unter dem Estrich"}, {label: "Hohlraumtrocknung", text: "Trockenbauwände, abgehängte Decken und Leitungsschächte werden von innen getrocknet, ohne dass Bauteile geöffnet werden müssen.", einsatz: "Wasser hinter Verkleidungen oder in Schächten"}, {label: "Kondensations- und Adsorptionstrockner", text: "Je nach Raumtemperatur und Feuchtigkeitsgrad kommt die passende Trocknertechnik zum Einsatz.", einsatz: "Kondensation bei normal temperierten Räumen, Adsorption auch bei niedrigen Temperaturen und für Dämmschichten"}, {label: "Infrarot-Flächentrocknung", text: "Heizplatten geben Wärme direkt an die feuchte Wandfläche ab und beschleunigen so die Austrocknung.", einsatz: "Durchfeuchtetes Mauerwerk"}]
 faq:
   - q: "Was kostet eine professionelle Bautrocknung?"
     a: "Die Kosten richten sich nach Schadensumfang, Trocknungsdauer und eingesetzter Technik. Ist der Wasserschaden durch Leitungswasser verursacht, übernimmt in den meisten Fällen die Gebäudeversicherung die Kosten."
@@ -17,11 +18,15 @@ faq:
     a: "Als Trocknungsfirma sind wir unter anderem in Neuss, Grevenbroich, Düsseldorf, Köln, Krefeld, Mönchengladbach und vielen weiteren Städten der Region im Einsatz. Eine Übersicht aller Einsatzgebiete finden Sie weiter unten auf dieser Seite."
 ---
 
+## Was ist eine Bautrocknung?
+
+Bautrocknung, auch Gebäudetrocknung oder technische Trocknung genannt, entzieht Wänden, Decken, Estrich und Dämmung mit Trocknungsgeräten kontrolliert die Feuchtigkeit. Nötig wird sie vor allem nach einem Wasserschaden, aber auch während der Bauphase. Nach einem Wasserschaden dauert sie in der Regel 14 bis 21 Tage. Abgeschlossen ist sie erst, wenn die Messwerte die Zielfeuchte bestätigen.
+
 ## Kontrollierte Bautrocknung – schnell, fachgerecht, ohne Folgeschäden
 
 Ob nach einem Rohrbruch, Starkregen oder während der Bauphase: Feuchtigkeit in Wänden, Decken und Böden muss zügig und kontrolliert entfernt werden, damit sich keine Schäden an der Bausubstanz oder Schimmel bilden. Wir setzen professionelle Kondensations- und Adsorptionstrockner ein, messen die Restfeuchte fortlaufend und dokumentieren den Trocknungsverlauf lückenlos – für eine reibungslose Abrechnung mit Ihrer Versicherung.
 
-Als etablierte Trocknungsfirma für Gebäudetrocknung sind wir überall dort im Einsatz, wo ein Wasserschaden schnelles Handeln erfordert – von Neuss und Grevenbroich über Düsseldorf bis Köln und die umliegenden Kreise Mettmann und Heinsberg. Unsere Trocknungsgeräte laufen rund um die Uhr, damit Wände, Estrich und Dämmung so schnell wie möglich wieder trocken sind.
+Als etablierte [Trocknungsfirma aus Neuss](/ueber-uns/) sind wir überall dort im Einsatz, wo ein Wasserschaden schnelles Handeln erfordert – von Neuss und Grevenbroich über Düsseldorf bis Köln und die umliegenden Kreise Mettmann und Heinsberg. Unsere Trocknungsgeräte laufen rund um die Uhr, damit Wände, Estrich und Dämmung so schnell wie möglich wieder trocken sind.
 
 ## Echte Einsätze aus unserer Praxis
 
@@ -38,7 +43,7 @@ Nach einem Wasserschaden reicht es meist nicht, Fenster zu öffnen oder einen ei
 - anhaltende Geruchsbelastung
 - höhere Folgekosten, wenn Schäden erst spät entdeckt werden
 
-Professionelle Trocknungsgeräte erzeugen ein kontrolliertes Klima aus Temperatur und Luftfeuchtigkeit, das die Austrocknung um ein Vielfaches beschleunigt – mit lückenloser Messung, damit der Erfolg auch nachweisbar ist.
+Professionelle Trocknungsgeräte erzeugen ein kontrolliertes Klima aus Temperatur und Luftfeuchtigkeit, das die Austrocknung um ein Vielfaches beschleunigt – mit lückenloser Messung, damit der Erfolg auch nachweisbar ist. Was ein Ventilator leistet und was nicht, erklärt der Ratgeber [Warum ein Ventilator nicht ausreicht](/effiziente-bautrocknung-warum-der-einfache-ventilator-nicht-ausreicht/).
 
 ## Der Ablauf einer technischen Bautrocknung
 
@@ -57,11 +62,18 @@ Die Kosten einer Bautrocknung hängen vom Einzelfall ab. Maßgeblich sind vor al
 - die voraussichtliche Trocknungsdauer
 - der Stromverbrauch der eingesetzten Technik über den gesamten Zeitraum
 
-Liegt ein versicherter Leitungswasserschaden vor, übernimmt in den meisten Fällen die **Gebäudeversicherung** die Kosten der Bautrocknung. Wir protokollieren Geräteeinsatz und Stromverbrauch so, dass die Abrechnung mit Ihrer Versicherung reibungslos verläuft.
+Liegt ein versicherter Leitungswasserschaden vor, übernimmt in den meisten Fällen die **Gebäudeversicherung** die Kosten der Bautrocknung. Wir protokollieren Geräteeinsatz und Stromverbrauch so, dass die Abrechnung mit Ihrer Versicherung reibungslos verläuft. Die Preisfaktoren im Einzelnen stehen im Ratgeber [Bautrocknung Kosten](/bautrocknung-kosten-was-kostet-die-technische-trocknung/).
 
 ## Wie lange dauert eine Bautrocknung?
 
-Je nach Schwere des Schadens dauert eine technische Trocknung in der Regel zwischen 14 und 21 Tagen. Bei stark durchfeuchteter Dämmschicht unter dem Estrich kann es auch länger dauern, bei oberflächlichen Schäden mitunter kürzer. Wir führen regelmäßige Kontrollmessungen durch und informieren Sie laufend über den Fortschritt.
+Je nach Schwere des Schadens dauert eine technische Trocknung in der Regel zwischen 14 und 21 Tagen. Bei oberflächlichen Schäden geht es mitunter schneller. Wie lange die Geräte laufen müssen, hängt vor allem davon ab:
+
+- **Durchfeuchtungsgrad:** Wasser, das nur kurz stand, trocknet schneller als Feuchtigkeit, die lange unbemerkt eingezogen ist.
+- **Betroffene Bauteile:** Ist die Dämmschicht unter dem Estrich stark durchfeuchtet, kann die Trocknung länger dauern.
+- **Estrichart:** Zementestrich braucht in der Regel mehr Zeit als Calciumsulfatestrich.
+- **Raumtemperatur und Zugänglichkeit:** Beides entscheidet mit darüber, welche Geräte sich eignen und wo sie stehen können.
+
+Wir führen regelmäßige Kontrollmessungen durch und informieren Sie laufend über den Fortschritt.
 
 ## Bautrocknung für Hausverwaltungen und Vermieter
 

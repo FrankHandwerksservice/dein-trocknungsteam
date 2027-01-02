@@ -7,7 +7,7 @@ import FaqAccordion from '../components/FaqAccordion.astro';
 import Breadcrumb from '../components/Breadcrumb.astro';
 import { bildmasse } from '../lib/bilder';
 
-const { title, heroSubtitle, metaDescription, heroImage, techniquesHeading, techniquesImage, techniques, cities, citiesHeading, citiesIntro, faq, serviceType, relatedPosts, ortsseiten = [], ogImage } = Astro.props;
+const { title, heroSubtitle, metaDescription, heroImage, techniquesHeading, techniquesImage, techniques, techniquesSpalten, cities, citiesHeading, citiesIntro, faq, serviceType, relatedPosts, ortsseiten = [], ogImage } = Astro.props;
 
 const heroMasse = await bildmasse(heroImage);
 const techniquesMasse = await bildmasse(techniquesImage);
@@ -97,7 +97,16 @@ const combinedJsonLd = JSON.stringify(jsonLdBlocks);
         )}
         <div class="prose">
           <h2>{techniquesHeading}</h2>
-          {techniques.map((t) => (
+          {techniquesSpalten ? (
+            <table class="techniques-table">
+              <thead><tr>{techniquesSpalten.map((s: string) => <th scope="col">{s}</th>)}</tr></thead>
+              <tbody>
+                {techniques.map((t) => (
+                  <tr><th scope="row">{t.label}</th><td>{t.text}</td>{t.einsatz && <td>{t.einsatz}</td>}</tr>
+                ))}
+              </tbody>
+            </table>
+          ) : techniques.map((t) => (
             <p><strong>{t.label}</strong> — {t.text}</p>
           ))}
         </div>
@@ -200,6 +209,8 @@ const combinedJsonLd = JSON.stringify(jsonLdBlocks);
       position: absolute;
       inset: 0;
     }
+    .techniques-table { border-collapse: collapse; font-size: .95rem; }
+    .techniques-table :is(th, td) { text-align: left; vertical-align: top; padding: .6rem .8rem .6rem 0; border-bottom: 1px solid var(--color-border); hyphens: auto; }
     .cities-intro {
       color: var(--color-ink-soft);
       max-width: 75ch;

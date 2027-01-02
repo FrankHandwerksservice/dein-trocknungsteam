@@ -18,7 +18,7 @@ Nach einem Wasserschaden sind meist mehrere Gewerke gefragt: [Leckortung](/lecko
 - **Schnittstellenfehler**, wenn ein Gewerk nicht genau weiß, was das vorherige gemacht hat – etwa wenn nach der Trocknung nicht dokumentiert ist, welche Bereiche wirklich vollständig trocken sind
 - **Mehrfacher Erklärungsaufwand** gegenüber der Versicherung, wenn jeder Anbieter eigene Rechnungen und Nachweise liefert
 
-Ein zentraler Ansprechpartner löst genau diese Probleme.
+Ein zentraler Ansprechpartner löst genau diese Probleme. Wer Sie bei uns betreut, erfahren Sie auf der Seite [Über uns](/ueber-uns/).
 
 ## Was eine Komplettsanierung aus einer Hand umfasst
 

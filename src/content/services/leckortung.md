@@ -21,7 +21,7 @@ faq:
 
 Ein unentdecktes Leck oder ein Rohrbruch richtet oft schon in kurzer Zeit erhebliche Schäden an – vor allem, wenn er lange unbemerkt bleibt. Schon kleine Undichtigkeiten in Leitungen oder auf Flachdächern führen zu Feuchtigkeit und Schimmel. Deshalb zählt bei einem Rohrbruch jede Minute: Wir stoppen den Schaden, orten die Leckstelle ohne Ausgraben oder Aufstemmen und starten sofort mit Trocknung und lückenloser Dokumentation für Ihre Versicherung.
 
-Als erfahrene Leckortungsfirma orten wir Wasserschäden punktgenau und zerstörungsfrei – ob undichte Wasserleitung, Rohrbruch unter dem Estrich oder Leckage in der Fußbodenheizung. Unser Team ist für Kunden in Neuss, Grevenbroich, Düsseldorf, Köln und der gesamten Region rund um den Rhein-Kreis Neuss im Einsatz.
+Als erfahrene Leckortungsfirma orten wir Wasserschäden punktgenau und zerstörungsfrei – ob undichte Wasserleitung, Rohrbruch unter dem Estrich oder Leckage in der Fußbodenheizung. [Unser Team aus Neuss](/ueber-uns/) ist für Kunden in Neuss, Grevenbroich, Düsseldorf, Köln und der gesamten Region rund um den Rhein-Kreis Neuss im Einsatz.
 
 ## Anzeichen für ein verstecktes Leck
 

@@ -1,9 +1,10 @@
 ---
-title: "Sanierung nach Wasserschäden"
+title: "Sanierung nach Wasserschaden"
 heroSubtitle: "Ob Malerarbeiten, Trockenbau oder Bodenarbeiten. Wir machen das!"
-metaDescription: "Professionelle Sanierung nach Wasserschaden: Malerarbeiten, Trockenbau & Bodenbeläge in Neuss & Düsseldorf."
+metaDescription: "Sanierung nach Wasserschaden: Ablauf, Dauer, Kostenfaktoren und was die Versicherung zahlt. Trockenbau, Maler- und Bodenarbeiten aus einer Hand."
 heroImage: "/images/sanierung/malerarbeiten.webp"
-techniquesHeading: "Die Leistungen unserer Sanierung im Überblick"
+techniquesHeading: "Welche Arbeiten gehören zur Sanierung?"
+techniquesSpalten: ["Gewerk", "Was gemacht wird"]
 techniquesImage: "/images/sanierung/bodenverlegung.webp"
 techniques: [{label: "Trockenbauarbeiten", text: "Austausch von Gipskartonplatten, Aufbau neuer Vorsatzschalen und Deckensanierung."}, {label: "Malerarbeiten", text: "Tapezierarbeiten, Anstriche, Schleif- und Spachtelarbeiten sowie schimmelhemmende Beschichtungen."}, {label: "Bodenarbeiten", text: "Entfernung beschädigter Böden, Verlegung neuer Bodenbeläge und Montage von Sockelleisten."}, {label: "Schadensaufnahme und Versicherungsabstimmung", text: "Wir dokumentieren den Schaden und stimmen den gesamten Ablauf direkt mit Ihrer Versicherung ab."}]
 faq:
@@ -17,15 +18,19 @@ faq:
     a: "Wir sind unter anderem in Neuss, Grevenbroich, Düsseldorf, Köln, Krefeld, Mönchengladbach und vielen weiteren Städten der Region im Einsatz. Eine Übersicht aller Einsatzgebiete finden Sie weiter unten auf dieser Seite."
 ---
 
+## Was gehört zur Sanierung nach einem Wasserschaden?
+
+Sanierung nach einem Wasserschaden heißt: Beschädigte Teile von Wänden, Decken und Böden werden ersetzt und die Räume wieder bewohnbar gemacht. Zur Wasserschadensanierung gehören vor allem Trockenbau-, Maler- und Bodenarbeiten. Sie beginnt erst, wenn die Abschlussmessung der [Bautrocknung](/bautrocknung/) zeigt, dass die Bauteile trocken sind, und dauert danach meist wenige Tage bis wenige Wochen.
+
 ## Sanierung aus einer Hand – schnell wieder bewohnbar
 
-Nach einem Wasserschaden bleiben oft sichtbare Spuren an Wänden, Decken und Böden zurück. Wir setzen die betroffenen Bereiche fachgerecht wieder instand – von der Schadensaufnahme über Rückbau und Trocknung bis zu Maler- und Bodenarbeiten. So ist Ihre Immobilie schnell wieder bewohnbar, die gesamte Abwicklung stimmen wir direkt mit Ihrer Versicherung ab.
+Nach einem Wasserschaden bleiben oft sichtbare Spuren an Wänden, Decken und Böden zurück. Wir setzen die betroffenen Bereiche fachgerecht wieder instand – von der Schadensaufnahme über Rückbau und Trocknung bis zu Maler- und Bodenarbeiten. So ist Ihre Immobilie schnell wieder bewohnbar, die gesamte Abwicklung stimmen wir direkt mit Ihrer Versicherung ab. Wer hinter dem Betrieb steht, lesen Sie auf der Seite [Über Dein Trocknungsteam](/ueber-uns/).
 
-## Wann beginnt die Wiederherstellung?
+## Wann kann die Sanierung beginnen?
 
-Ein häufiger Fehler ist, mit Maler- oder Bodenarbeiten zu beginnen, bevor Wände und Estrich wirklich trocken sind. Feuchtigkeit, die noch im Bauteil steckt, kann neue Anstriche zum Abplatzen bringen oder Bodenbeläge aufquellen lassen. Deshalb starten wir die Wiederherstellung erst nach der Freigabe durch die abschließende Feuchtemessung der Bautrocknung – dokumentiert im Trocknungsbericht. So vermeiden Sie doppelte Arbeiten und zusätzliche Kosten.
+Die Sanierung kann beginnen, sobald die abschließende Feuchtemessung die Bauteile freigibt. Ein häufiger Fehler ist, mit Maler- oder Bodenarbeiten zu beginnen, bevor Wände und Estrich wirklich trocken sind. Feuchtigkeit, die noch im Bauteil steckt, kann neue Anstriche zum Abplatzen bringen oder Bodenbeläge aufquellen lassen. Deshalb starten wir die Wiederherstellung erst nach der Freigabe durch die abschließende Feuchtemessung der Bautrocknung – dokumentiert im Trocknungsbericht. So vermeiden Sie doppelte Arbeiten und zusätzliche Kosten.
 
-## Der Ablauf der Wiederherstellung
+## Wie läuft die Sanierung nach einem Wasserschaden ab?
 
 1. **Schadensaufnahme.** Nach Abschluss der Bautrocknung dokumentieren wir, welche Bauteile beschädigt sind und welche Gewerke für die Wiederherstellung nötig sind.
 2. **Abstimmung mit der Versicherung.** Wir klären Umfang und Kostenübernahme direkt mit Ihrem Versicherer, damit die Sanierung ohne Verzögerung starten kann.
@@ -33,7 +38,7 @@ Ein häufiger Fehler ist, mit Maler- oder Bodenarbeiten zu beginnen, bevor Wänd
 4. **Maler- und Spachtelarbeiten.** Wände und Decken erhalten neue Anstriche oder Tapeten, bei Bedarf mit schimmelhemmender Beschichtung.
 5. **Bodenarbeiten & Übergabe.** Beschädigte Böden werden entfernt und neu verlegt, Sockelleisten montiert – zum Abschluss erfolgt die gemeinsame Abnahme mit Ihnen.
 
-## Was kostet die Wiederherstellung?
+## Was kostet die Sanierung und wer zahlt sie?
 
 Die Kosten hängen vor allem von diesen Faktoren ab:
 
@@ -42,7 +47,7 @@ Die Kosten hängen vor allem von diesen Faktoren ab:
 - der gewünschten Ausführungsqualität der Materialien
 - eventuellen Sonderwünschen, die über die reine Instandsetzung hinausgehen
 
-Bei einem versicherten Leitungswasserschaden übernimmt in der Regel die **Gebäudeversicherung** die Kosten der Wiederherstellung der Bausubstanz. Für beschädigte Einrichtungsgegenstände wie Möbel ist dagegen die Hausratversicherung zuständig. Wir stimmen den Ablauf und die Kostenübernahme auf Wunsch direkt mit Ihrer Versicherung ab.
+Bei einem versicherten Leitungswasserschaden übernimmt in der Regel die **Gebäudeversicherung** die Kosten der Wiederherstellung der Bausubstanz. Für beschädigte Einrichtungsgegenstände wie Möbel ist dagegen die Hausratversicherung zuständig. Wir stimmen den Ablauf und die Kostenübernahme auf Wunsch direkt mit Ihrer Versicherung ab. Was für Eigentümer, Vermieter und Mieter gilt, steht im Ratgeber [Wer zahlt die Sanierung nach einem Wasserschaden?](/wer-zahlt-die-sanierung-nach-einem-wasserschaden/)
 
 ## Wiederherstellung für Hausverwaltungen und Vermieter
 
